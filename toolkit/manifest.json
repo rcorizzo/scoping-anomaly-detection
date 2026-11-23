@@ -6334,11 +6334,30 @@
     },
     {
       "path": "visual/heatmap.py",
-      "original_bytes": 7063,
-      "published_bytes": 7063,
-      "original_sha256": "2954f553680b79281051a8f8a469cda7929cf7a614c160f17f5b0f2b38a97ef1",
-      "published_sha256": "2954f553680b79281051a8f8a469cda7929cf7a614c160f17f5b0f2b38a97ef1",
-      "transformation": "unchanged",
+      "source_archive": "article-analysis-master-2.zip",
+      "source_archive_sha256": "3e948c6e06434f27187bf2ab66dcfb5c8972c02a56fcbb52d6fbb6d65876cd7e",
+      "archive_revision_identifier": "d0c6500d244929e5571b4cea00ccc94e825cb06e",
+      "archive_member": "article-analysis-master/visual/heatmap.py",
+      "original_bytes": 11642,
+      "published_bytes": 11642,
+      "original_sha256": "8f2129f6ddc1bf27220d48540caedef179100a85081a59b19cc20e6987e964ab",
+      "published_sha256": "8f2129f6ddc1bf27220d48540caedef179100a85081a59b19cc20e6987e964ab",
+      "transformation": "unchanged upstream source bytes",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0,
+      "previous_published_sha256": "2954f553680b79281051a8f8a469cda7929cf7a614c160f17f5b0f2b38a97ef1"
+    },
+    {
+      "path": "visual/manual_heatmap_generation/heatmap_from_filtered_articles.py",
+      "source_archive": "article-analysis-master-2.zip",
+      "source_archive_sha256": "3e948c6e06434f27187bf2ab66dcfb5c8972c02a56fcbb52d6fbb6d65876cd7e",
+      "archive_revision_identifier": "d0c6500d244929e5571b4cea00ccc94e825cb06e",
+      "archive_member": "article-analysis-master/visual/manual_heatmap_generation/heatmap_from_filtered_articles.py",
+      "original_bytes": 10899,
+      "published_bytes": 10899,
+      "original_sha256": "5b06dcdf8d93c315d4ba7631f750bfa9d01cb423ab7f0163034ab50e5d0c06b6",
+      "published_sha256": "5b06dcdf8d93c315d4ba7631f750bfa9d01cb423ab7f0163034ab50e5d0c06b6",
+      "transformation": "unchanged upstream source bytes",
       "email_address_replacements": 0,
       "email_column_cells_cleared": 0
     },
@@ -6394,5 +6413,18 @@
     }
   ],
   "source_archive_file_count": 1520,
-  "published_archive_file_count": 51
+  "published_archive_file_count": 52,
+  "source_layout": "Base source archive with two explicitly identified plotting files imported from the newer supplied archive.",
+  "additional_source_archives": [
+    {
+      "source_archive": "article-analysis-master-2.zip",
+      "source_archive_sha256": "3e948c6e06434f27187bf2ab66dcfb5c8972c02a56fcbb52d6fbb6d65876cd7e",
+      "archive_revision_identifier": "d0c6500d244929e5571b4cea00ccc94e825cb06e",
+      "imported_paths": [
+        "visual/heatmap.py",
+        "visual/manual_heatmap_generation/heatmap_from_filtered_articles.py"
+      ],
+      "import_scope": "Targeted heatmap source update only; no datasets or other source files imported."
+    }
+  ]
 }

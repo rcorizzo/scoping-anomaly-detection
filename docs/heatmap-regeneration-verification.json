@@ -1,0 +1,245 @@
+{
+  "upstream_revision": "d0c6500d244929e5571b4cea00ccc94e825cb06e",
+  "source_workbook": "filtered_articles.xlsx",
+  "source_sha256": "b94710d0eae00e013ee0ef418d285716df6a52b0b3d8f12c9e437f6fc850e417",
+  "configuration": "search_data_original.json",
+  "configuration_sha256": "c82627a492a01be84908174e54941f2e5d9eacd597f55e0f2fa1754f0c873641",
+  "generator_sha256": "5b06dcdf8d93c315d4ba7631f750bfa9d01cb423ab7f0163034ab50e5d0c06b6",
+  "wrapper_sha256": "0bdb4359ac0acc839752fdba392b2a68b0ebcb7e3073524a6dd6c0ed9b0264a2",
+  "retained_records": 11079,
+  "property_groups": [
+    "Main topics",
+    "Supervision type",
+    "Learning setting",
+    "Application Domain",
+    "Data modality",
+    "Data type",
+    "Data source",
+    "AI models - DL",
+    "AI models - Shallow",
+    "Concerns"
+  ],
+  "selection": "Native Boolean is_article_relevant = True; configured property columns only, excluding Paper type.",
+  "counting": "One contribution per unordered pair of distinct (group, property) tags per retained record.",
+  "comparison": {
+    "sheets": 45,
+    "numeric_cells": 5560,
+    "values_and_labels_match": true,
+    "reference_sha256": "5d47e81b7b67d65485b18e4062e5dc18609dba4904771083f2f296c988c6b204"
+  },
+  "software_versions": {
+    "numpy": "2.3.5",
+    "pandas": "2.3.3",
+    "matplotlib": "3.10.7",
+    "seaborn": "0.13.2",
+    "openpyxl": "3.1.5"
+  },
+  "files": [
+    {
+      "path": "heatmap_ai-models-dl_ai-models-shallow.pdf",
+      "sha256": "98dc336fae9ee592c88385bdba24331eb34a101118eb13cba990af3d70ac9434"
+    },
+    {
+      "path": "heatmap_ai-models-dl_application-domain.pdf",
+      "sha256": "660ac3f72eb64467f31ecef5c05cd8585ad140e8e5082d2831d6167f097c4939"
+    },
+    {
+      "path": "heatmap_ai-models-dl_concerns.pdf",
+      "sha256": "178481d86a09e6a485d458a89c043c15dbda92dbb560e6af76b240bfc0220bd9"
+    },
+    {
+      "path": "heatmap_ai-models-dl_data-modality.pdf",
+      "sha256": "8e52b9889e81cdf30662167365f43c46b0385a2c6e41a38f50a37d3248ca8360"
+    },
+    {
+      "path": "heatmap_ai-models-dl_data-source.pdf",
+      "sha256": "eec75affd54d23d88f0f0a1a985c40e6309c534658d02b59459dfeeb7b6187e2"
+    },
+    {
+      "path": "heatmap_ai-models-dl_data-type.pdf",
+      "sha256": "6f326ed97d99b50e7f02585accbc4da4486478440d9d61da1f0df7b9890cc9da"
+    },
+    {
+      "path": "heatmap_ai-models-dl_learning-setting.pdf",
+      "sha256": "c46387c79a884c5ece2a83b55ef851ba0e559a1c73f8f773f2c4755fb7324fd8"
+    },
+    {
+      "path": "heatmap_ai-models-dl_main-topics.pdf",
+      "sha256": "08f7ec5067909181e1244b99f3e1b7327b62bfdb55c3c14eb6164f40c17859e1"
+    },
+    {
+      "path": "heatmap_ai-models-dl_supervision-type.pdf",
+      "sha256": "5d7a5ab05a2e1c20e6a4bd2d613e3a62a9c0de3e9eddd8d2f49c39b8eb27ab1a"
+    },
+    {
+      "path": "heatmap_ai-models-shallow_application-domain.pdf",
+      "sha256": "b63a768f64be9c2c8f3f808a80ca64a804cfcf6437126ce77486ea64761ff810"
+    },
+    {
+      "path": "heatmap_ai-models-shallow_concerns.pdf",
+      "sha256": "4ab6cd743d0a221feb9db9bdb099bde87901df5b219627f9a5b9167cb4f985f1"
+    },
+    {
+      "path": "heatmap_ai-models-shallow_data-modality.pdf",
+      "sha256": "4fbab2e276f305193f60fef1d372c3b748243f63bf94dd15fabac57dabc5a5c0"
+    },
+    {
+      "path": "heatmap_ai-models-shallow_data-source.pdf",
+      "sha256": "318b1ff5df73f1096f6e34f4764a35bd72b07dceece3c6416c6ae6ebaa79fccf"
+    },
+    {
+      "path": "heatmap_ai-models-shallow_data-type.pdf",
+      "sha256": "754aef7cef16a90c6413ae1099d1db935b5422309c9b8df0d7be73919cd6bbfe"
+    },
+    {
+      "path": "heatmap_ai-models-shallow_learning-setting.pdf",
+      "sha256": "0b4a63915b3cea6064ef461ea385b22902ffc734d73028f5caea5659bff0e05a"
+    },
+    {
+      "path": "heatmap_ai-models-shallow_main-topics.pdf",
+      "sha256": "997f66e4c4b12b83809421f24f52c0b20c524f08b330cf1a94935dffb74f3b37"
+    },
+    {
+      "path": "heatmap_ai-models-shallow_supervision-type.pdf",
+      "sha256": "9b5f95a6bb4ce85ad1e884cfa17910b9d2da4dd7f4b5d1f82ec6c1f0747ea1b0"
+    },
+    {
+      "path": "heatmap_application-domain_concerns.pdf",
+      "sha256": "608694c1c795d85db0d2f290b1b8cd15a55dd892e0e22609aaf19b36f9c8d5b8"
+    },
+    {
+      "path": "heatmap_application-domain_data-modality.pdf",
+      "sha256": "ac56a0f2a7c26c1b53c2c74fbd744c95dda378ecd1a45135dcb7686a5f9590fa"
+    },
+    {
+      "path": "heatmap_application-domain_data-source.pdf",
+      "sha256": "3c9e5da9cfd6474eb1245fb5078551b8bc122612c01b840c49d0bc66ecb0c82e"
+    },
+    {
+      "path": "heatmap_application-domain_data-type.pdf",
+      "sha256": "0514856783b08df2fddea4228e1a77f94ddd6741712db86e4aabd7ecc2073e49"
+    },
+    {
+      "path": "heatmap_application-domain_learning-setting.pdf",
+      "sha256": "68b93d94e18bb841855f5371590faddb6e59ce75e7504517525b1208b50350d3"
+    },
+    {
+      "path": "heatmap_application-domain_main-topics.pdf",
+      "sha256": "30a60d1a7a282b467ea47e5eea62b4f020acbdcbb18776003d4c3cf8b19e13d9"
+    },
+    {
+      "path": "heatmap_application-domain_supervision-type.pdf",
+      "sha256": "479746a3e2f732c5eb965c6bb1995e327307695f269f149c6c2404fa75486b11"
+    },
+    {
+      "path": "heatmap_concerns_data-modality.pdf",
+      "sha256": "c8114d198954115e63cc95cc118224d55ad390a1fb77eb6a1cc7aeba8bff443b"
+    },
+    {
+      "path": "heatmap_concerns_data-source.pdf",
+      "sha256": "4c529ee6a84b8eb5a9b52fc182fbb2a2f2700549addb1718b70a8a0f38a2021a"
+    },
+    {
+      "path": "heatmap_concerns_data-type.pdf",
+      "sha256": "eecf5154c939311d3901139f875cdf912e0b8b99ac7be14daac0b00963520b39"
+    },
+    {
+      "path": "heatmap_concerns_learning-setting.pdf",
+      "sha256": "f688786ad3b083ee475105ed1d84549b1e3a23cd111443ce776f10ccb7a09a00"
+    },
+    {
+      "path": "heatmap_concerns_main-topics.pdf",
+      "sha256": "db94925391ed26fc3876112b9d601c52364430aa9dea34c817b864180964ac0e"
+    },
+    {
+      "path": "heatmap_concerns_supervision-type.pdf",
+      "sha256": "0d3de536804522d9fa397b9c1cfacb871bfa5ae3dbcbdaf4eed26e1d0eb02a6a"
+    },
+    {
+      "path": "heatmap_data-modality_data-source.pdf",
+      "sha256": "543ff342d2005477b0e711148d3459d600215ef034dd3e7e2c5e203b9b4da32d"
+    },
+    {
+      "path": "heatmap_data-modality_data-type.pdf",
+      "sha256": "3e582c94e347f765f6ca69d6ada9e21610d63075001844462d66f3c09a372d0f"
+    },
+    {
+      "path": "heatmap_data-modality_learning-setting.pdf",
+      "sha256": "98bb1f4939af6c453b4d6fbfe079db5548b82c03846a22b0b5c4eaaa695ac4cb"
+    },
+    {
+      "path": "heatmap_data-modality_main-topics.pdf",
+      "sha256": "a656721b7ed53de03dca74c0a82b73023207d16201ad721b917a41835ad7b638"
+    },
+    {
+      "path": "heatmap_data-modality_supervision-type.pdf",
+      "sha256": "55af619dcd4c7d2c5a627c9b4359ce0f39b5844ba28053e79ac6df4983cd6109"
+    },
+    {
+      "path": "heatmap_data-source_data-type.pdf",
+      "sha256": "e010f4efb10c5d7435bd66a26133631a6a832c071350606d5bcfab829c178b72"
+    },
+    {
+      "path": "heatmap_data-source_learning-setting.pdf",
+      "sha256": "b42bf0bfcd6b93d0f148d3ed589d9145b4b8c9ffb63f4b0c3f71f31afd132379"
+    },
+    {
+      "path": "heatmap_data-source_main-topics.pdf",
+      "sha256": "f6ac864bf61eeb820ee6f7f1afa37724dfc6c7684812a1e6957130f73fdd1a42"
+    },
+    {
+      "path": "heatmap_data-source_supervision-type.pdf",
+      "sha256": "eaf2986c66d070184b383a6c3efba9745e41f44e13fe5792db3ac50f8ff2de36"
+    },
+    {
+      "path": "heatmap_data-type_learning-setting.pdf",
+      "sha256": "7f1d63b6c6e5e79110416ea41570c2e7ffa0af3d5ca95c9c7faeec70a5568a7d"
+    },
+    {
+      "path": "heatmap_data-type_main-topics.pdf",
+      "sha256": "7ae65e77ab5255898e7568feff2f48d089d58958c9c80874d383e3daeab84924"
+    },
+    {
+      "path": "heatmap_data-type_supervision-type.pdf",
+      "sha256": "ec82215d81dd062c57f291e4e44ed4d60bbdda50959309d3ac7b0cacebbef2c1"
+    },
+    {
+      "path": "heatmap_learning-setting_main-topics.pdf",
+      "sha256": "805039963578b21c076bb10e13743c72127b087adc9644d292876bd490cd9ed0"
+    },
+    {
+      "path": "heatmap_learning-setting_supervision-type.pdf",
+      "sha256": "1686c480533876d584946ca418f80ac63368b36cbd8ed6fb6b4fb74ada447579"
+    },
+    {
+      "path": "heatmap_main-topics_supervision-type.pdf",
+      "sha256": "3ce37cb1f0964824c2cc3ebf6d44aadc1a95e6a0513f3b2d715d7eb28f950d1e"
+    },
+    {
+      "path": "heatmap_counts.xlsx",
+      "sha256": "7ef7d029adfb8066fa459aeef38e542d9124dadb8c4f74a14765d34a5a4e3da3"
+    }
+  ],
+  "verified_on": "2026-11-23",
+  "source_import": {
+    "source_archive": "article-analysis-master-2.zip",
+    "source_archive_sha256": "3e948c6e06434f27187bf2ab66dcfb5c8972c02a56fcbb52d6fbb6d65876cd7e",
+    "upstream_revision": "d0c6500d244929e5571b4cea00ccc94e825cb06e",
+    "imported_files": [
+      "visual/heatmap.py",
+      "visual/manual_heatmap_generation/heatmap_from_filtered_articles.py"
+    ],
+    "toolkit_files": 52
+  },
+  "pdf_text_check": {
+    "pdfs_checked": 45,
+    "numeric_annotations_checked": 5560,
+    "annotation_values_match_generated_workbook": true
+  },
+  "regression_tests": {
+    "full_suite_tests": 31,
+    "passed": true,
+    "reciprocal_summation_mutation_detected": true
+  },
+  "verification_scope": "Approved-cohort matrix values, labels, and numeric PDF annotations. Generated-output hashes identify this run, not byte identity with supplied PDFs. Existing result and figure assets were not replaced."
+}

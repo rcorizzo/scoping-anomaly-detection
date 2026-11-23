@@ -36,6 +36,8 @@ Each version has a manifest identifying its source archive, configuration, trans
 
 [toolkit/](../toolkit/) contains the supplied source archive identified by revision `65087b32ca5001c41726a67f00c3e5cee9ee47fe`, with source manifest, dependency specifications, and Dockerfile. The source archive revision, result processing date, and revision-stage figure workflow are documented separately.
 
+Two targeted heatmap files are imported verbatim from the newer supplied archive revision `d0c6500d244929e5571b4cea00ccc94e825cb06e`. The [source-update record](heatmap-source-update.md) identifies them and the approved-cohort regeneration command. The [verification report](heatmap-regeneration-verification.json) records agreement of all 45 generated count matrices with the supplied workbook.
+
 [historical_query_urls/](../historical_query_urls/) contains deduplicated anomaly-review query URLs recovered from supplied cached link tables, with source-file provenance. These URLs describe those cached versions; the approved configuration and processing logs identify the current analytical input. Raw cache bodies, unrelated review datasets, and contact lists are not part of the public deposit.
 
 ## 4. Visualizations
@@ -55,12 +57,12 @@ Each version has a manifest identifying its source archive, configuration, trans
 | [top_paths](../top_paths/) | Four supplied path PDFs. |
 | [upset](../upset/) | Nine supplied intersection PDFs. |
 
-The supplemental manifests identify the author-supplied manuscript source commit. The reproducible core workflow and the supplied supplemental outputs are distinct artifact sets. The presentation script for the selected sunbursts removes only the central total and `articles` labels; it does not recalculate their sectors. Selected Sankeys preserve the supplied bytes.
+The supplemental manifests identify the author-supplied manuscript source commit. The 45 count heatmaps now also have a deposited direct-record generator and a verified regeneration workflow; they remain distinct from the three domain-normalized core heatmaps. Other supplemental outputs retain their supplied-asset provenance. The presentation script for the selected sunbursts removes only the central total and `articles` labels; it does not recalculate their sectors. Selected Sankeys preserve the supplied bytes.
 
 Annual prevalence uses all retained records in a year. Core heatmap prevalence uses all retained records with the stated domain tag. Sunbursts instead condition on tags in both displayed dimensions and divide a record's unit weight across its tags. Sankey band weights and raw node labels are distinguished in the manuscript captions. These measures should not be interchanged.
 
 ## 5. Verification and Reuse
 
-Run `python3 scripts/verify_snapshot.py` to check result-version and toolkit inventories, hashes, workbook integrity, and contact-email removal. For a supplied supplemental directory, use `python3 scripts/verify_snapshot.py --snapshot DIRECTORY`. Core numerical verification is available through `python3 scripts/revision_analysis.py --verify-only`; regression tests run with `python3 -m unittest discover -s scripts -p 'test_*.py' -v` after installing both pinned requirement files. The selected presentation derivatives are checked by their dedicated regression tests and provenance manifest.
+Run `python3 scripts/verify_snapshot.py` to check result-version and toolkit inventories, hashes, workbook integrity, and contact-email removal. For a supplied supplemental directory, use `python3 scripts/verify_snapshot.py --snapshot DIRECTORY`. Core numerical verification is available through `python3 scripts/revision_analysis.py --verify-only`; regression tests run with `python3 -m unittest discover -s scripts -p 'test_*.py' -v` after installing the three pinned requirement files listed in the README. The selected presentation derivatives are checked by their dedicated regression tests and provenance manifest.
 
 Public copies omit standalone contact lists and remove contact-email values. Manifests record these transformations while retaining source hashes. Cite the manuscript, approved result identifier, and exact repository commit when reusing the package. Source attribution and the original publications' rights remain applicable.

@@ -1,7 +1,7 @@
 {
   "snapshot_id": "overleaf-heatmaps-corrected-f381c3e",
   "source_manuscript_commit": "f381c3ecba545b9248718c5871f924d9d3e0ab42",
-  "artifact_role": "author-supplied supplemental output; generation source not included in this deposit",
+  "artifact_role": "Author-supplied supplemental output with separately deposited, numerically verified generation source.",
   "replaces_deposited_paths": true,
   "prior_bytes_preserved_by_git_history": true,
   "files": [
@@ -466,5 +466,14 @@
       "email_column_cells_cleared": 0
     }
   ],
-  "published_archive_file_count": 46
+  "published_archive_file_count": 46,
+  "reproduction": {
+    "source_revision": "d0c6500d244929e5571b4cea00ccc94e825cb06e",
+    "generator": "toolkit/visual/manual_heatmap_generation/heatmap_from_filtered_articles.py",
+    "wrapper": "scripts/regenerate_toolkit_heatmaps.py",
+    "verification_report": "docs/heatmap-regeneration-verification.json",
+    "sheets_verified": 45,
+    "numeric_cells_verified": 5560,
+    "numeric_pdf_annotations_verified": 5560
+  }
 }

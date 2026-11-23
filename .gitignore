@@ -10,3 +10,4 @@ results_AnomalyDetection_20250430.zip
 .venv/
 .venv-revision/
 toolkit/data/
+/reproduced_heatmaps/

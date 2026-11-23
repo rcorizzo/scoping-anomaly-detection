@@ -57,7 +57,7 @@ Use Python 3.12 and the pinned scientific packages:
 git clone https://github.com/rcorizzo/scoping-anomaly-detection.git
 cd scoping-anomaly-detection
 python3 -m venv .venv-revision
-.venv-revision/bin/python -m pip install -r scripts/requirements-revision.txt -r scripts/requirements-selected-figures.txt
+.venv-revision/bin/python -m pip install -r scripts/requirements-revision.txt -r scripts/requirements-selected-figures.txt -r scripts/requirements-toolkit-heatmaps.txt
 .venv-revision/bin/python scripts/revision_analysis.py
 .venv-revision/bin/python scripts/revision_analysis.py --verify-only
 .venv-revision/bin/python -m unittest discover -s scripts -p 'test_*.py' -v
@@ -72,6 +72,14 @@ For the selected supplemental presentation files, install `scripts/requirements-
 The **[toolkit/](toolkit/)** directory contains the literature-analysis source: retrieval implementations, metadata filtering, duplicate handling, category extraction, aggregation, and visualization. Unrelated review datasets are excluded.
 
 The supplied source revision is `65087b32ca5001c41726a67f00c3e5cee9ee47fe`. The [toolkit documentation](toolkit/README.md) describes its configuration, entry point, and output formats. Original dependency specifications and the Dockerfile are included.
+
+The heatmap generator and direct-record heatmap script are updated from the supplied source revision `d0c6500d244929e5571b4cea00ccc94e825cb06e`. Their exact source hashes and import scope are recorded in the toolkit manifest. See the [heatmap reproduction instructions](docs/heatmap-source-update.md). To regenerate the 45 count heatmaps in a separate directory:
+
+```bash
+.venv-revision/bin/python scripts/regenerate_toolkit_heatmaps.py --no-crop
+```
+
+The wrapper selects the 11,079 retained records and configured property columns, then checks every generated workbook value and label against the supplied count workbook. The original published figures are preserved.
 
 ## 5. Integrity and Data Handling
 
