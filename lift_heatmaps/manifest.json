@@ -1,0 +1,470 @@
+{
+  "snapshot_id": "overleaf-lift-heatmaps-f381c3e",
+  "source_manuscript_commit": "f381c3ecba545b9248718c5871f924d9d3e0ab42",
+  "artifact_role": "author-supplied supplemental output; generation source not included in this deposit",
+  "replaces_deposited_paths": false,
+  "prior_bytes_preserved_by_git_history": false,
+  "files": [
+    {
+      "path": "lift_ai-models-dl_ai-models-shallow.pdf",
+      "original_bytes": 30070,
+      "published_bytes": 30070,
+      "original_sha256": "705b8bd32305b5e7fd2a3473f3a01405f11fc95e72d47d93dc09929d127e57dd",
+      "published_sha256": "705b8bd32305b5e7fd2a3473f3a01405f11fc95e72d47d93dc09929d127e57dd",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "lift_ai-models-dl_application-domain.pdf",
+      "original_bytes": 29779,
+      "published_bytes": 29779,
+      "original_sha256": "260dc70f6723cc18f38f5804335df18173f7aef80b6b948e706b98a874a1bc0e",
+      "published_sha256": "260dc70f6723cc18f38f5804335df18173f7aef80b6b948e706b98a874a1bc0e",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "lift_ai-models-dl_concerns.pdf",
+      "original_bytes": 28722,
+      "published_bytes": 28722,
+      "original_sha256": "23f31a9aa0f3367177a795397386b186279701d9e821a15e15a75fd5efc06611",
+      "published_sha256": "23f31a9aa0f3367177a795397386b186279701d9e821a15e15a75fd5efc06611",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "lift_ai-models-dl_data-modality.pdf",
+      "original_bytes": 26449,
+      "published_bytes": 26449,
+      "original_sha256": "7e00100f9e9629d78e509c9f80de98a7f33e0816c9ee03a6ac2be7cee60630b3",
+      "published_sha256": "7e00100f9e9629d78e509c9f80de98a7f33e0816c9ee03a6ac2be7cee60630b3",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "lift_ai-models-dl_data-source.pdf",
+      "original_bytes": 26447,
+      "published_bytes": 26447,
+      "original_sha256": "4367f4888a29abb4390249769b0943b9b04c978933510e39520b67a4c04528c0",
+      "published_sha256": "4367f4888a29abb4390249769b0943b9b04c978933510e39520b67a4c04528c0",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "lift_ai-models-dl_data-type.pdf",
+      "original_bytes": 29187,
+      "published_bytes": 29187,
+      "original_sha256": "9680c22d0be3476b2436a0d9d1c0d20f0bc76ec4ad6585c937fe85df28997811",
+      "published_sha256": "9680c22d0be3476b2436a0d9d1c0d20f0bc76ec4ad6585c937fe85df28997811",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "lift_ai-models-dl_learning-setting.pdf",
+      "original_bytes": 28370,
+      "published_bytes": 28370,
+      "original_sha256": "9ed095b3543beade63a7f6f497002e1a29782900dfaf99386f30dda7bd831621",
+      "published_sha256": "9ed095b3543beade63a7f6f497002e1a29782900dfaf99386f30dda7bd831621",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "lift_ai-models-dl_main-topics.pdf",
+      "original_bytes": 27155,
+      "published_bytes": 27155,
+      "original_sha256": "488d79820ed1c658f10e8f69f8965444fd58f22d00fda71bd5b47fcfbaa6f237",
+      "published_sha256": "488d79820ed1c658f10e8f69f8965444fd58f22d00fda71bd5b47fcfbaa6f237",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "lift_ai-models-dl_supervision-type.pdf",
+      "original_bytes": 28080,
+      "published_bytes": 28080,
+      "original_sha256": "0723c174fea8daf66b2e114c6dda9e1a070aa3c644c20347fa4c05ae18e59e1c",
+      "published_sha256": "0723c174fea8daf66b2e114c6dda9e1a070aa3c644c20347fa4c05ae18e59e1c",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "lift_ai-models-shallow_application-domain.pdf",
+      "original_bytes": 31469,
+      "published_bytes": 31469,
+      "original_sha256": "26d4e25d521bb38ff3b5f3ebcea3093c38295c667d9e76ba3dc6156f7fa3657a",
+      "published_sha256": "26d4e25d521bb38ff3b5f3ebcea3093c38295c667d9e76ba3dc6156f7fa3657a",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "lift_ai-models-shallow_concerns.pdf",
+      "original_bytes": 30287,
+      "published_bytes": 30287,
+      "original_sha256": "fda7cdb024e35d3c748b3bd7b06e7bda374a0d0221e6d7e431faa86bee1a2a84",
+      "published_sha256": "fda7cdb024e35d3c748b3bd7b06e7bda374a0d0221e6d7e431faa86bee1a2a84",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "lift_ai-models-shallow_data-modality.pdf",
+      "original_bytes": 27705,
+      "published_bytes": 27705,
+      "original_sha256": "ae235bd48e073bb7a63b18ab97bef8fc38e8d793291d4bd4f8a9d3cb6bed2ca5",
+      "published_sha256": "ae235bd48e073bb7a63b18ab97bef8fc38e8d793291d4bd4f8a9d3cb6bed2ca5",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "lift_ai-models-shallow_data-source.pdf",
+      "original_bytes": 27619,
+      "published_bytes": 27619,
+      "original_sha256": "45d756a81182bd15d8c1340947634e9a6fb7f8d90afdcc2a1387b158a2ae0b3d",
+      "published_sha256": "45d756a81182bd15d8c1340947634e9a6fb7f8d90afdcc2a1387b158a2ae0b3d",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "lift_ai-models-shallow_data-type.pdf",
+      "original_bytes": 30532,
+      "published_bytes": 30532,
+      "original_sha256": "999d372b0280dea1cc29fda6b33546608b4360ba1eb3ca2a1221774652aedcb1",
+      "published_sha256": "999d372b0280dea1cc29fda6b33546608b4360ba1eb3ca2a1221774652aedcb1",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "lift_ai-models-shallow_learning-setting.pdf",
+      "original_bytes": 30027,
+      "published_bytes": 30027,
+      "original_sha256": "79f2a0cefe83a8ceed77750450bb116be165285638146e1571872b928de9d9e9",
+      "published_sha256": "79f2a0cefe83a8ceed77750450bb116be165285638146e1571872b928de9d9e9",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "lift_ai-models-shallow_main-topics.pdf",
+      "original_bytes": 28754,
+      "published_bytes": 28754,
+      "original_sha256": "ebd9d998cdd962dc93b714bbf629ac0a67d344bd9b3fd2848484e3fb52025fc7",
+      "published_sha256": "ebd9d998cdd962dc93b714bbf629ac0a67d344bd9b3fd2848484e3fb52025fc7",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "lift_ai-models-shallow_supervision-type.pdf",
+      "original_bytes": 29557,
+      "published_bytes": 29557,
+      "original_sha256": "337ce8f2c7c1d9394bb0f121169f80b71ef8774cb876d75ea8c72c69624e7075",
+      "published_sha256": "337ce8f2c7c1d9394bb0f121169f80b71ef8774cb876d75ea8c72c69624e7075",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "lift_application-domain_concerns.pdf",
+      "original_bytes": 29690,
+      "published_bytes": 29690,
+      "original_sha256": "399ffa60affbf897e265798192af643c337ee8ade1cd2c65095560b2e1756388",
+      "published_sha256": "399ffa60affbf897e265798192af643c337ee8ade1cd2c65095560b2e1756388",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "lift_application-domain_data-modality.pdf",
+      "original_bytes": 26330,
+      "published_bytes": 26330,
+      "original_sha256": "0db513a484d43e2cc3a07b7fa9f54c4921cddb718fcadbe431146eba1d5bdbad",
+      "published_sha256": "0db513a484d43e2cc3a07b7fa9f54c4921cddb718fcadbe431146eba1d5bdbad",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "lift_application-domain_data-source.pdf",
+      "original_bytes": 26781,
+      "published_bytes": 26781,
+      "original_sha256": "09b27c2dff7e46c63a215227a5061b7af91080dc393aa0a6b847b1548b67b25a",
+      "published_sha256": "09b27c2dff7e46c63a215227a5061b7af91080dc393aa0a6b847b1548b67b25a",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "lift_application-domain_data-type.pdf",
+      "original_bytes": 29715,
+      "published_bytes": 29715,
+      "original_sha256": "77b66445415b360c0c3c19d26ab2ed0cc99318941e389959bccb3b14020996de",
+      "published_sha256": "77b66445415b360c0c3c19d26ab2ed0cc99318941e389959bccb3b14020996de",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "lift_application-domain_learning-setting.pdf",
+      "original_bytes": 29155,
+      "published_bytes": 29155,
+      "original_sha256": "4b9a805f080428217be9642b28e84bb5a37d2635e63da9dd563b6a3b9fb49b27",
+      "published_sha256": "4b9a805f080428217be9642b28e84bb5a37d2635e63da9dd563b6a3b9fb49b27",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "lift_application-domain_main-topics.pdf",
+      "original_bytes": 27287,
+      "published_bytes": 27287,
+      "original_sha256": "5c0f4f38685cbf1ed4af88f1c6d26ff93bbd1de85bd69af3f91653db70991d09",
+      "published_sha256": "5c0f4f38685cbf1ed4af88f1c6d26ff93bbd1de85bd69af3f91653db70991d09",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "lift_application-domain_supervision-type.pdf",
+      "original_bytes": 28653,
+      "published_bytes": 28653,
+      "original_sha256": "1c1f4d68fbf133a6e09b96134b85bca6e66467c9d511a1b4bb7791866ec5138f",
+      "published_sha256": "1c1f4d68fbf133a6e09b96134b85bca6e66467c9d511a1b4bb7791866ec5138f",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "lift_concerns_data-modality.pdf",
+      "original_bytes": 25695,
+      "published_bytes": 25695,
+      "original_sha256": "35dd546c0b17e8305141ad1b5ef9bda2f3e2d5b7bfbcd0e9c347b12e7d95419a",
+      "published_sha256": "35dd546c0b17e8305141ad1b5ef9bda2f3e2d5b7bfbcd0e9c347b12e7d95419a",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "lift_concerns_data-source.pdf",
+      "original_bytes": 24991,
+      "published_bytes": 24991,
+      "original_sha256": "d8b672cec9bd62007a16cf373d08afcb706e7e284c3c474b3ce866b0e40be3f0",
+      "published_sha256": "d8b672cec9bd62007a16cf373d08afcb706e7e284c3c474b3ce866b0e40be3f0",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "lift_concerns_data-type.pdf",
+      "original_bytes": 28704,
+      "published_bytes": 28704,
+      "original_sha256": "84f69c83f7b1c4679e31a928eb333a6fb08f6343b9f4d3090a7c78e90a7ea143",
+      "published_sha256": "84f69c83f7b1c4679e31a928eb333a6fb08f6343b9f4d3090a7c78e90a7ea143",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "lift_concerns_learning-setting.pdf",
+      "original_bytes": 27805,
+      "published_bytes": 27805,
+      "original_sha256": "be47d448905a77075a5c306a10084a9406ddb71b01158d028f7e00651d7986d5",
+      "published_sha256": "be47d448905a77075a5c306a10084a9406ddb71b01158d028f7e00651d7986d5",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "lift_concerns_main-topics.pdf",
+      "original_bytes": 26111,
+      "published_bytes": 26111,
+      "original_sha256": "8b4c2d804998eddb607a929629de2377fb894fc6116d52c2b5c6f8bc8d09292b",
+      "published_sha256": "8b4c2d804998eddb607a929629de2377fb894fc6116d52c2b5c6f8bc8d09292b",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "lift_concerns_supervision-type.pdf",
+      "original_bytes": 26878,
+      "published_bytes": 26878,
+      "original_sha256": "2d14026212f1aac28808952afbaa4100313d64d8f1546cc7625e830f0cab1ee1",
+      "published_sha256": "2d14026212f1aac28808952afbaa4100313d64d8f1546cc7625e830f0cab1ee1",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "lift_data-modality_data-source.pdf",
+      "original_bytes": 23476,
+      "published_bytes": 23476,
+      "original_sha256": "9173f42de011757a5c8e57b727e6cd3b1b517d50fdf287deb64c4606da68b106",
+      "published_sha256": "9173f42de011757a5c8e57b727e6cd3b1b517d50fdf287deb64c4606da68b106",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "lift_data-modality_data-type.pdf",
+      "original_bytes": 24916,
+      "published_bytes": 24916,
+      "original_sha256": "fbf489c8e1097aa7d2af6d017173bcd2ba109ff085ec2fbd105382cc6d12e41d",
+      "published_sha256": "fbf489c8e1097aa7d2af6d017173bcd2ba109ff085ec2fbd105382cc6d12e41d",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "lift_data-modality_learning-setting.pdf",
+      "original_bytes": 24370,
+      "published_bytes": 24370,
+      "original_sha256": "0b6ced21c75179cf366871c2a1c736bcdda89787d009bd42f8d84aef42565fe4",
+      "published_sha256": "0b6ced21c75179cf366871c2a1c736bcdda89787d009bd42f8d84aef42565fe4",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "lift_data-modality_main-topics.pdf",
+      "original_bytes": 23729,
+      "published_bytes": 23729,
+      "original_sha256": "7a5b4aa55e689051eb3439e517da914bfd6794028fecbb41d52f9298182bc08d",
+      "published_sha256": "7a5b4aa55e689051eb3439e517da914bfd6794028fecbb41d52f9298182bc08d",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "lift_data-modality_supervision-type.pdf",
+      "original_bytes": 24212,
+      "published_bytes": 24212,
+      "original_sha256": "9db13e64cb70bb394777c5775ca9076f6d2732e15d7784ce3aaed0c50b454fb9",
+      "published_sha256": "9db13e64cb70bb394777c5775ca9076f6d2732e15d7784ce3aaed0c50b454fb9",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "lift_data-source_data-type.pdf",
+      "original_bytes": 25290,
+      "published_bytes": 25290,
+      "original_sha256": "a801998c6c6a5017f5acebb41affdf956a90f7bf24fe77972c458264f13c3763",
+      "published_sha256": "a801998c6c6a5017f5acebb41affdf956a90f7bf24fe77972c458264f13c3763",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "lift_data-source_learning-setting.pdf",
+      "original_bytes": 25216,
+      "published_bytes": 25216,
+      "original_sha256": "efe3c2da439bd51b4008dc16ddc2b3607f2568d977c6f8585e78ea06fb3b1afb",
+      "published_sha256": "efe3c2da439bd51b4008dc16ddc2b3607f2568d977c6f8585e78ea06fb3b1afb",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "lift_data-source_main-topics.pdf",
+      "original_bytes": 24003,
+      "published_bytes": 24003,
+      "original_sha256": "b724ca112457ccc8b353ef10bf73b2a5e32a4dd7fc31ee00d7bb539ea552cae5",
+      "published_sha256": "b724ca112457ccc8b353ef10bf73b2a5e32a4dd7fc31ee00d7bb539ea552cae5",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "lift_data-source_supervision-type.pdf",
+      "original_bytes": 24475,
+      "published_bytes": 24475,
+      "original_sha256": "6e68ec4c594738f0a781753e6fa57ed7516d12698686e53651804a46d23fd994",
+      "published_sha256": "6e68ec4c594738f0a781753e6fa57ed7516d12698686e53651804a46d23fd994",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "lift_data-type_learning-setting.pdf",
+      "original_bytes": 28023,
+      "published_bytes": 28023,
+      "original_sha256": "1150131e03eac88762cedbe5816c2e0ff84132f5535377f328d6cfb4548986fe",
+      "published_sha256": "1150131e03eac88762cedbe5816c2e0ff84132f5535377f328d6cfb4548986fe",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "lift_data-type_main-topics.pdf",
+      "original_bytes": 26539,
+      "published_bytes": 26539,
+      "original_sha256": "fbf00e25bde4d7a4f0f26579dbdcdc03442424007b72d43118a2f07acdb97f7e",
+      "published_sha256": "fbf00e25bde4d7a4f0f26579dbdcdc03442424007b72d43118a2f07acdb97f7e",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "lift_data-type_supervision-type.pdf",
+      "original_bytes": 27639,
+      "published_bytes": 27639,
+      "original_sha256": "63446476b0ee105951f090ed445233f26dc56cbeb427dfac89c6d048e934ff99",
+      "published_sha256": "63446476b0ee105951f090ed445233f26dc56cbeb427dfac89c6d048e934ff99",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "lift_learning-setting_main-topics.pdf",
+      "original_bytes": 25708,
+      "published_bytes": 25708,
+      "original_sha256": "7ed5448ee852c43254bd82b44d9017f016f2e3e68ac696598445937cc5f75946",
+      "published_sha256": "7ed5448ee852c43254bd82b44d9017f016f2e3e68ac696598445937cc5f75946",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "lift_learning-setting_supervision-type.pdf",
+      "original_bytes": 26513,
+      "published_bytes": 26513,
+      "original_sha256": "1fd8a8e724570f00f5a937e3ada97ccb18b12dc6cad4f65aca0cf9b42b80f4a3",
+      "published_sha256": "1fd8a8e724570f00f5a937e3ada97ccb18b12dc6cad4f65aca0cf9b42b80f4a3",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "lift_main-topics_supervision-type.pdf",
+      "original_bytes": 25588,
+      "published_bytes": 25588,
+      "original_sha256": "9f62f2384918aa592059f5d29859b8c1c22238b36868d0d691b02ae89d561b6a",
+      "published_sha256": "9f62f2384918aa592059f5d29859b8c1c22238b36868d0d691b02ae89d561b6a",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "lift_tables.xlsx",
+      "original_bytes": 99961,
+      "published_bytes": 99961,
+      "original_sha256": "cd4d867318e8b7018c57632741f52acde0f72da60acee9cc8d3ff167a9d2a9e9",
+      "published_sha256": "cd4d867318e8b7018c57632741f52acde0f72da60acee9cc8d3ff167a9d2a9e9",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    }
+  ],
+  "published_archive_file_count": 46
+}

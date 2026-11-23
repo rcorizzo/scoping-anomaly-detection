@@ -1,13 +1,12 @@
 {
-  "manuscript_commit": "227891e123c7235aeda69b77356ca1b38a5cb980",
   "status": "completed",
-  "scope": "Retained-record total, full 2016--2025 publication period, active manuscript plot assets, frozen analysis input, and generated analysis tables",
+  "scope": "Retained total, 2016--2025 publication window, 11 core and five selected plot PDFs, frozen analysis input, generated tables, and record-flow source",
   "retained_records": 11079,
   "publication_period": {
     "start": "2016-01-01",
     "end": "2025-12-31"
   },
-  "matched_manuscript_figures": 11,
+  "matched_manuscript_figures": 16,
   "matched_analysis_tables": 9,
   "matched_record_flow_sources": 1,
   "files": [
@@ -140,14 +139,51 @@
     {
       "kind": "record_flow_source",
       "path": "figures_revision4/prisma-record-flow.tex",
-      "sha256": "a9904d321ce5557fdbda55304be18d4554478d2a075ed59596aee02f534078a4",
-      "manuscript_sha256": "a9904d321ce5557fdbda55304be18d4554478d2a075ed59596aee02f534078a4"
+      "sha256": "b4c0a8733141bd97ffe2c5bdb7057774a752e7de70ea90464eb68a121d64c716",
+      "manuscript_sha256": "b4c0a8733141bd97ffe2c5bdb7057774a752e7de70ea90464eb68a121d64c716"
+    },
+    {
+      "kind": "selected_manuscript_figure",
+      "path": "figures_revision5/sankey_groups_application-domain_data-type_ai-models-dl_reported-only.pdf",
+      "sha256": "e07dfb3960dbf29b303f65808ca9b0f78b1a1400fc8f20112f3ae93f7fa846e6",
+      "manuscript_sha256": "e07dfb3960dbf29b303f65808ca9b0f78b1a1400fc8f20112f3ae93f7fa846e6"
+    },
+    {
+      "kind": "selected_manuscript_figure",
+      "path": "figures_revision5/sankey_groups_application-domain_data-type_ai-models-shallow_reported-only.pdf",
+      "sha256": "b7204f84dbf828d96c920df2efe789abd6e9dc11992f316aa332d5b2f197cb14",
+      "manuscript_sha256": "b7204f84dbf828d96c920df2efe789abd6e9dc11992f316aa332d5b2f197cb14"
+    },
+    {
+      "kind": "selected_manuscript_figure",
+      "path": "figures_revision5/sunburst_application-domain_ai-models-dl_reported-only.pdf",
+      "sha256": "8461d5ade9fa2ec4acb22fc195e3013b4e96db598c2fd01a2b776b5f4936d445",
+      "manuscript_sha256": "8461d5ade9fa2ec4acb22fc195e3013b4e96db598c2fd01a2b776b5f4936d445"
+    },
+    {
+      "kind": "selected_manuscript_figure",
+      "path": "figures_revision5/sunburst_application-domain_data-type_reported-only.pdf",
+      "sha256": "62ae2754cd326d7cdb63bfceddfbeb234393f8377d68f49f74a2d3dc72ee4dd0",
+      "manuscript_sha256": "62ae2754cd326d7cdb63bfceddfbeb234393f8377d68f49f74a2d3dc72ee4dd0"
+    },
+    {
+      "kind": "selected_manuscript_figure",
+      "path": "figures_revision5/sunburst_application-domain_supervision-type_reported-only.pdf",
+      "sha256": "1d10ba118aabbc788b386663061c5354b1d1143dd64d7bd0bde37191c7987095",
+      "manuscript_sha256": "1d10ba118aabbc788b386663061c5354b1d1143dd64d7bd0bde37191c7987095"
     }
   ],
   "corrected_pairwise_heatmaps": {
     "directory": "heatmaps_corrected",
     "pdf_count": 45,
     "workbook_numeric_cells_verified": 5560,
-    "workbook_pdf_counts_match": true
-  }
+    "workbook_counts_match_retained_tag_intersections": true,
+    "verification_scope": "Numeric workbook cells; supplemental PDF geometry and labels are supplied artifacts.",
+    "source_manuscript_commit": "f381c3ecba545b9248718c5871f924d9d3e0ab42"
+  },
+  "manuscript_base_commit": "f381c3ecba545b9248718c5871f924d9d3e0ab42",
+  "verification_date": "2026-11-23",
+  "revision_identity": "File hashes identify the revised manuscript assets before its final commit.",
+  "core_manuscript_figures": 11,
+  "selected_manuscript_figures": 5
 }

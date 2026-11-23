@@ -1,0 +1,130 @@
+{
+  "snapshot_id": "overleaf-chord-f381c3e",
+  "source_manuscript_commit": "f381c3ecba545b9248718c5871f924d9d3e0ab42",
+  "artifact_role": "author-supplied supplemental output; generation source not included in this deposit",
+  "replaces_deposited_paths": false,
+  "prior_bytes_preserved_by_git_history": false,
+  "files": [
+    {
+      "path": "chord_application-domain_ai-models-dl.pdf",
+      "original_bytes": 71063,
+      "published_bytes": 71063,
+      "original_sha256": "c16845c140ad78ddcf42f761d39a2c29c2b4d78aedcd7165f6ecd5ed7eb12e6b",
+      "published_sha256": "c16845c140ad78ddcf42f761d39a2c29c2b4d78aedcd7165f6ecd5ed7eb12e6b",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "chord_application-domain_concerns.pdf",
+      "original_bytes": 70909,
+      "published_bytes": 70909,
+      "original_sha256": "15d057b118f57bf39a3981044d1e6c12c669a4b0f6db135de5f182a97668f21b",
+      "published_sha256": "15d057b118f57bf39a3981044d1e6c12c669a4b0f6db135de5f182a97668f21b",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "chord_application-domain_data-source.pdf",
+      "original_bytes": 43829,
+      "published_bytes": 43829,
+      "original_sha256": "3c75e7d5b8d4e9391ffe99c1e683f0f95d3b25f6654bd6ab05e469a612f13d0c",
+      "published_sha256": "3c75e7d5b8d4e9391ffe99c1e683f0f95d3b25f6654bd6ab05e469a612f13d0c",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "chord_application-domain_data-type.pdf",
+      "original_bytes": 70288,
+      "published_bytes": 70288,
+      "original_sha256": "9287b09f366043c2442277188b55564d0d6aa137c1b1bdb94a105d67a404f49a",
+      "published_sha256": "9287b09f366043c2442277188b55564d0d6aa137c1b1bdb94a105d67a404f49a",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "chord_application-domain_supervision-type.pdf",
+      "original_bytes": 51516,
+      "published_bytes": 51516,
+      "original_sha256": "a96451c09354f7c886f45e6628f0294d62c910a57b07da45004e13ea9b2570cf",
+      "published_sha256": "a96451c09354f7c886f45e6628f0294d62c910a57b07da45004e13ea9b2570cf",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "chord_data-source_ai-models-shallow.pdf",
+      "original_bytes": 44840,
+      "published_bytes": 44840,
+      "original_sha256": "9fe84b71bef7355fb7035d1fe1fa3853e2886bd48abf7b6debee26f2401217c2",
+      "published_sha256": "9fe84b71bef7355fb7035d1fe1fa3853e2886bd48abf7b6debee26f2401217c2",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "chord_data-source_data-type.pdf",
+      "original_bytes": 40009,
+      "published_bytes": 40009,
+      "original_sha256": "13ea6dfea22c3fca470da14564074a53732c263a2e245f729a3897d42af99b7f",
+      "published_sha256": "13ea6dfea22c3fca470da14564074a53732c263a2e245f729a3897d42af99b7f",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "chord_data-type_ai-models-dl.pdf",
+      "original_bytes": 64145,
+      "published_bytes": 64145,
+      "original_sha256": "792bba98cc72cff1fbea8269ab5b18dee8828c6e358ca1c46033625dba79ec8e",
+      "published_sha256": "792bba98cc72cff1fbea8269ab5b18dee8828c6e358ca1c46033625dba79ec8e",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "chord_data-type_supervision-type.pdf",
+      "original_bytes": 46712,
+      "published_bytes": 46712,
+      "original_sha256": "949898ff7390744abff92f36dde0c69c47697644be29e88ad3b8662ad7116294",
+      "published_sha256": "949898ff7390744abff92f36dde0c69c47697644be29e88ad3b8662ad7116294",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "chord_main-topics_application-domain.pdf",
+      "original_bytes": 43541,
+      "published_bytes": 43541,
+      "original_sha256": "b67b85322691734de23241bb809e7f4a15a5e0adbca258e888518a5fb18a0105",
+      "published_sha256": "b67b85322691734de23241bb809e7f4a15a5e0adbca258e888518a5fb18a0105",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "chord_supervision-type_ai-models-dl.pdf",
+      "original_bytes": 47798,
+      "published_bytes": 47798,
+      "original_sha256": "6ace3fd2e9ea9ea2dffac327bd3cadc2784c3bc2d47e42f9b437e066486ab90b",
+      "published_sha256": "6ace3fd2e9ea9ea2dffac327bd3cadc2784c3bc2d47e42f9b437e066486ab90b",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "chord_supervision-type_ai-models-shallow.pdf",
+      "original_bytes": 52005,
+      "published_bytes": 52005,
+      "original_sha256": "8908f41ce49c3a92927c6e30675bda63ac005c4a828856f28c8bc8d154164a34",
+      "published_sha256": "8908f41ce49c3a92927c6e30675bda63ac005c4a828856f28c8bc8d154164a34",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    }
+  ],
+  "published_archive_file_count": 12
+}

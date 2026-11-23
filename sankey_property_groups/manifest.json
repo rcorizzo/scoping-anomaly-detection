@@ -1,0 +1,150 @@
+{
+  "snapshot_id": "overleaf-sankey-property-groups-f381c3e",
+  "source_manuscript_commit": "f381c3ecba545b9248718c5871f924d9d3e0ab42",
+  "artifact_role": "author-supplied supplemental output; generation source not included in this deposit",
+  "replaces_deposited_paths": false,
+  "prior_bytes_preserved_by_git_history": false,
+  "files": [
+    {
+      "path": "sankey_groups_all.pdf",
+      "original_bytes": 593659,
+      "published_bytes": 593659,
+      "original_sha256": "c3285f5c84dbf3f183b6c0b0c622fcf5cd2fdc3e478a0169e10885d16dce98d0",
+      "published_sha256": "c3285f5c84dbf3f183b6c0b0c622fcf5cd2fdc3e478a0169e10885d16dce98d0",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "sankey_groups_all_reported-only.pdf",
+      "original_bytes": 486747,
+      "published_bytes": 486747,
+      "original_sha256": "d4e19354bd92971669f00c17e44e2d50b7ddee8238cc8dd092c13b97cbe4884a",
+      "published_sha256": "d4e19354bd92971669f00c17e44e2d50b7ddee8238cc8dd092c13b97cbe4884a",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "sankey_groups_application-domain_data-type_ai-models-dl.pdf",
+      "original_bytes": 204656,
+      "published_bytes": 204656,
+      "original_sha256": "50b8bdc20d43b406bf2bed48018a4a6e4015ceaad4f2ace3d66922a309af4fec",
+      "published_sha256": "50b8bdc20d43b406bf2bed48018a4a6e4015ceaad4f2ace3d66922a309af4fec",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "sankey_groups_application-domain_data-type_ai-models-dl_reported-only.pdf",
+      "original_bytes": 180194,
+      "published_bytes": 180194,
+      "original_sha256": "e07dfb3960dbf29b303f65808ca9b0f78b1a1400fc8f20112f3ae93f7fa846e6",
+      "published_sha256": "e07dfb3960dbf29b303f65808ca9b0f78b1a1400fc8f20112f3ae93f7fa846e6",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "sankey_groups_application-domain_data-type_ai-models-shallow.pdf",
+      "original_bytes": 226531,
+      "published_bytes": 226531,
+      "original_sha256": "02d5bc74d25d4e848e91388dba6a4d8998bcf21e5142212be07fd8c222475954",
+      "published_sha256": "02d5bc74d25d4e848e91388dba6a4d8998bcf21e5142212be07fd8c222475954",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "sankey_groups_application-domain_data-type_ai-models-shallow_reported-only.pdf",
+      "original_bytes": 200750,
+      "published_bytes": 200750,
+      "original_sha256": "b7204f84dbf828d96c920df2efe789abd6e9dc11992f316aa332d5b2f197cb14",
+      "published_sha256": "b7204f84dbf828d96c920df2efe789abd6e9dc11992f316aa332d5b2f197cb14",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "sankey_groups_data-modality_ai-models-dl_concerns.pdf",
+      "original_bytes": 165452,
+      "published_bytes": 165452,
+      "original_sha256": "a6a4c6f00dec5e6a03de0c73657a40c135f09ad519f48a209372e2474bbf1b35",
+      "published_sha256": "a6a4c6f00dec5e6a03de0c73657a40c135f09ad519f48a209372e2474bbf1b35",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "sankey_groups_data-modality_ai-models-dl_concerns_reported-only.pdf",
+      "original_bytes": 134138,
+      "published_bytes": 134138,
+      "original_sha256": "1328df4cffd5409b8dfefeb983f772cad4f5953631e29e179dd4d4dde829c496",
+      "published_sha256": "1328df4cffd5409b8dfefeb983f772cad4f5953631e29e179dd4d4dde829c496",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "sankey_groups_data-source_data-type_data-modality.pdf",
+      "original_bytes": 120848,
+      "published_bytes": 120848,
+      "original_sha256": "da6506e4a03c81ba81b7fcf28895512f01e3100e5f949adb0c47f61bbc817ae0",
+      "published_sha256": "da6506e4a03c81ba81b7fcf28895512f01e3100e5f949adb0c47f61bbc817ae0",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "sankey_groups_data-source_data-type_data-modality_reported-only.pdf",
+      "original_bytes": 92464,
+      "published_bytes": 92464,
+      "original_sha256": "6d77d5a551d8e8b9082590acd04190e593ac4a6a0b6ba0203c80c34f014256cc",
+      "published_sha256": "6d77d5a551d8e8b9082590acd04190e593ac4a6a0b6ba0203c80c34f014256cc",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "sankey_groups_main-topics_application-domain_concerns.pdf",
+      "original_bytes": 176491,
+      "published_bytes": 176491,
+      "original_sha256": "2d726da5b7ff810a45fbc1aa335f3acdda924d5a762e2ba1c65a2201e69f6b4f",
+      "published_sha256": "2d726da5b7ff810a45fbc1aa335f3acdda924d5a762e2ba1c65a2201e69f6b4f",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "sankey_groups_main-topics_application-domain_concerns_reported-only.pdf",
+      "original_bytes": 166157,
+      "published_bytes": 166157,
+      "original_sha256": "815fa8f2ede6691ba8df15d4aeb90984d733640ef9f4318eef48f2256d851286",
+      "published_sha256": "815fa8f2ede6691ba8df15d4aeb90984d733640ef9f4318eef48f2256d851286",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "sankey_groups_supervision-type_learning-setting_ai-models-dl.pdf",
+      "original_bytes": 183281,
+      "published_bytes": 183281,
+      "original_sha256": "4b96d72377c992581557186c363a2d9e9b5d7ecef27b21e0f81cb50346115f97",
+      "published_sha256": "4b96d72377c992581557186c363a2d9e9b5d7ecef27b21e0f81cb50346115f97",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "sankey_groups_supervision-type_learning-setting_ai-models-dl_reported-only.pdf",
+      "original_bytes": 151800,
+      "published_bytes": 151800,
+      "original_sha256": "50b854258ff1c06741a5d2f1f3940f4a87bf379868d4696a8744bdba7de140cd",
+      "published_sha256": "50b854258ff1c06741a5d2f1f3940f4a87bf379868d4696a8744bdba7de140cd",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    }
+  ],
+  "published_archive_file_count": 14
+}

@@ -1,0 +1,100 @@
+{
+  "snapshot_id": "overleaf-upset-f381c3e",
+  "source_manuscript_commit": "f381c3ecba545b9248718c5871f924d9d3e0ab42",
+  "artifact_role": "author-supplied supplemental output; generation source not included in this deposit",
+  "replaces_deposited_paths": false,
+  "prior_bytes_preserved_by_git_history": false,
+  "files": [
+    {
+      "path": "upset_ai-models-dl.pdf",
+      "original_bytes": 33309,
+      "published_bytes": 33309,
+      "original_sha256": "4a15b5e3b814f14a9dd6e394459f462c684d0c34d2b639037ff036d2c56bc634",
+      "published_sha256": "4a15b5e3b814f14a9dd6e394459f462c684d0c34d2b639037ff036d2c56bc634",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "upset_ai-models-shallow.pdf",
+      "original_bytes": 33879,
+      "published_bytes": 33879,
+      "original_sha256": "295e41c5de01d8410d1552092c1043780a5545e6b7637bcff4d7bffd67c349b4",
+      "published_sha256": "295e41c5de01d8410d1552092c1043780a5545e6b7637bcff4d7bffd67c349b4",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "upset_application-domain.pdf",
+      "original_bytes": 33021,
+      "published_bytes": 33021,
+      "original_sha256": "67e124f2899ebbfd1c4cbcba32a6fada25708c894a85971b0cc0295e836be496",
+      "published_sha256": "67e124f2899ebbfd1c4cbcba32a6fada25708c894a85971b0cc0295e836be496",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "upset_concerns.pdf",
+      "original_bytes": 31747,
+      "published_bytes": 31747,
+      "original_sha256": "a9552ee324ff7bd4d7f6b0ef3f04fa53de05e1fdad518625bbf6a7c194a09d46",
+      "published_sha256": "a9552ee324ff7bd4d7f6b0ef3f04fa53de05e1fdad518625bbf6a7c194a09d46",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "upset_data-source.pdf",
+      "original_bytes": 24613,
+      "published_bytes": 24613,
+      "original_sha256": "cf16d61dcb8404d669c278e195f6a1364182ea2664324e97a744a8b11440b1c8",
+      "published_sha256": "cf16d61dcb8404d669c278e195f6a1364182ea2664324e97a744a8b11440b1c8",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "upset_data-type.pdf",
+      "original_bytes": 31927,
+      "published_bytes": 31927,
+      "original_sha256": "b6a44f70c81c0ff9965a4137f69412896977d5cd3eba1ad1e1e91cf8e56504da",
+      "published_sha256": "b6a44f70c81c0ff9965a4137f69412896977d5cd3eba1ad1e1e91cf8e56504da",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "upset_learning-setting.pdf",
+      "original_bytes": 32246,
+      "published_bytes": 32246,
+      "original_sha256": "be070a37734d98eca9865996f04c92499b7d7d0b6d1177e1903df85168067957",
+      "published_sha256": "be070a37734d98eca9865996f04c92499b7d7d0b6d1177e1903df85168067957",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "upset_main-topics.pdf",
+      "original_bytes": 24206,
+      "published_bytes": 24206,
+      "original_sha256": "004af870e8a5cfd46a8acf3ead59ad447b86635af040657322f6e8fc24266e24",
+      "published_sha256": "004af870e8a5cfd46a8acf3ead59ad447b86635af040657322f6e8fc24266e24",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "upset_supervision-type.pdf",
+      "original_bytes": 31212,
+      "published_bytes": 31212,
+      "original_sha256": "d88161e3f3db4a3e783af18cee8090bafe908b2e3466f972099460e227668d11",
+      "published_sha256": "d88161e3f3db4a3e783af18cee8090bafe908b2e3466f972099460e227668d11",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    }
+  ],
+  "published_archive_file_count": 9
+}

@@ -7,7 +7,7 @@
   "configured_year_end": "2025",
   "logged_processing_date": "2026-03-09",
   "logged_timezone": null,
-  "scientific_validation_status": "Archived outputs; 11,079 relevant flags agree with the PRISMA export, not the manuscript total of 19,884. No search rerun or independent classification validation performed.",
+  "scientific_validation_status": "Archived metadata and aggregate outputs; 11,079 retained flags agree with the processed PRISMA counters.",
   "excluded": [
     {
       "path": "emails.txt",

@@ -1,0 +1,587 @@
+{
+  "snapshot_id": "available-version-2025-08-15",
+  "prepared_on": "2026-11-23",
+  "version_role": "available historical result version; not the approved current mapping",
+  "approved_current": false,
+  "remote_gitlab_byte_identity_verified": false,
+  "source_archive": "results_Roberto_AnomalyDetection_20250717-3.zip",
+  "source_archive_sha256": "b978e27de7a8812c1d35d269124be06f4a9e6d165db65f5540f124aee82db87e",
+  "metadata_evidence": [
+    "search_data_original.json",
+    "searched_data.json",
+    "status_long.txt",
+    "aggr_prisma.xlsx",
+    "filtered_articles.xlsx"
+  ],
+  "configured_year_start": 2015,
+  "configured_year_end": 2024,
+  "processing_started": "2025-08-15 11:32:09",
+  "processing_completed": "2025-08-16 21:28:19",
+  "logged_timezone": null,
+  "retained_records": 19884,
+  "decision_counts": {
+    "excluded": 51694,
+    "retained": 19884
+  },
+  "archived_prisma_counters": {
+    "identified_database": 81275,
+    "identified_other": 0,
+    "_duplicates": 8449,
+    "_invalid_years": 1077,
+    "_incomplete_data": 41,
+    "qualitative_synthesis": 19884,
+    "quantitative_synthesis": 19884,
+    "after_duplicates_removed": 72826,
+    "records_screened": 72826,
+    "records_screened_excluded": 1118,
+    "assessed_eligibility": 71708,
+    "assessed_eligibility_excluded": 51824
+  },
+  "force_crawl": true,
+  "source_query_dates_verified": false,
+  "execution_commit_verified": false,
+  "scientific_validation_status": "Archived counters and decision flags checked; no retrieval rerun or independent semantic validation.",
+  "excluded": [
+    {
+      "path": "emails.txt",
+      "reason": "Dedicated contact list omitted"
+    }
+  ],
+  "files": [
+    {
+      "path": "aggr_keyword_source_pivot_relevant.xlsx",
+      "original_bytes": 6332,
+      "published_bytes": 6332,
+      "original_sha256": "76f63d99cb4dc74fa58b0ead1f8a6a36aa561b71249311103c29742ab5c1f1d7",
+      "published_sha256": "76f63d99cb4dc74fa58b0ead1f8a6a36aa561b71249311103c29742ab5c1f1d7",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "aggr_keyword_source_relevant.pdf",
+      "original_bytes": 17198,
+      "published_bytes": 17198,
+      "original_sha256": "c18d76888c5ca20221693779633a4d0f0f0de1d8ce21bdc49019adf1eccb5a8c",
+      "published_sha256": "c18d76888c5ca20221693779633a4d0f0f0de1d8ce21bdc49019adf1eccb5a8c",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "aggr_keyword_year_pivot_relevant.xlsx",
+      "original_bytes": 6399,
+      "published_bytes": 6399,
+      "original_sha256": "e6769c6415dc46b518785d0be50e9245acb2b8f6906f4ddd82612cde09aab86a",
+      "published_sha256": "e6769c6415dc46b518785d0be50e9245acb2b8f6906f4ddd82612cde09aab86a",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "aggr_keyword_year_relevant.pdf",
+      "original_bytes": 15107,
+      "published_bytes": 15107,
+      "original_sha256": "a6baa2ce8e755e5a6af74a6e9a9b87556e1cdf30fbab27f17e83c4172080e003",
+      "published_sha256": "a6baa2ce8e755e5a6af74a6e9a9b87556e1cdf30fbab27f17e83c4172080e003",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "aggr_num_countries_affiliations_authors.xlsx",
+      "original_bytes": 29547,
+      "published_bytes": 29547,
+      "original_sha256": "852ef4b7714228198bcf6ea554de8ead2660391d2f71d071c06fdb5d9f518d04",
+      "published_sha256": "852ef4b7714228198bcf6ea554de8ead2660391d2f71d071c06fdb5d9f518d04",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "aggr_prisma.pdf",
+      "original_bytes": 23757,
+      "published_bytes": 23757,
+      "original_sha256": "8b85bb33f74ed3b776b1d10de9835562066d65e979f90278b09ed2323ef5c9dd",
+      "published_sha256": "8b85bb33f74ed3b776b1d10de9835562066d65e979f90278b09ed2323ef5c9dd",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "aggr_prisma.xlsx",
+      "original_bytes": 6330,
+      "published_bytes": 6330,
+      "original_sha256": "9f2f2a3c174144fe31888f92d5bacf04daa9cdb82c2ccb2bea9423d5c8620ac8",
+      "published_sha256": "9f2f2a3c174144fe31888f92d5bacf04daa9cdb82c2ccb2bea9423d5c8620ac8",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "aggr_prisma_scoping.pdf",
+      "original_bytes": 23625,
+      "published_bytes": 23625,
+      "original_sha256": "2f119a01501fc8ff06f13c292a8e167d2f1f3b6f81a4d04dfefc562c3ca8b694",
+      "published_sha256": "2f119a01501fc8ff06f13c292a8e167d2f1f3b6f81a4d04dfefc562c3ca8b694",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "aggr_property_group_percentage_ai-models-dl.pdf",
+      "original_bytes": 19158,
+      "published_bytes": 19158,
+      "original_sha256": "8d666a4b04fa759a7b3e4dab4af45b2794b7ee2fb53b54c17badcef0800fb204",
+      "published_sha256": "8d666a4b04fa759a7b3e4dab4af45b2794b7ee2fb53b54c17badcef0800fb204",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "aggr_property_group_percentage_ai-models-shallow.pdf",
+      "original_bytes": 19642,
+      "published_bytes": 19642,
+      "original_sha256": "cdc2c5fbfc45078fab09ccd58aaa8b0ee4bf3e45c9f83d63a9e2672ee8c2380b",
+      "published_sha256": "cdc2c5fbfc45078fab09ccd58aaa8b0ee4bf3e45c9f83d63a9e2672ee8c2380b",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "aggr_property_group_percentage_application-domain.pdf",
+      "original_bytes": 18902,
+      "published_bytes": 18902,
+      "original_sha256": "b2f2312a65298226e864185fd528d27f21a968db98ea6c7f06ebdf193555fd89",
+      "published_sha256": "b2f2312a65298226e864185fd528d27f21a968db98ea6c7f06ebdf193555fd89",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "aggr_property_group_percentage_concerns.pdf",
+      "original_bytes": 17338,
+      "published_bytes": 17338,
+      "original_sha256": "9df56698b7565eb9a3c5fcce83da4e4b71871a1b0e8b63d7cde575347eac69b5",
+      "published_sha256": "9df56698b7565eb9a3c5fcce83da4e4b71871a1b0e8b63d7cde575347eac69b5",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "aggr_property_group_percentage_data-modality.pdf",
+      "original_bytes": 15200,
+      "published_bytes": 15200,
+      "original_sha256": "9490555061ea366c1677f97a2be8179b8bc1f13596f3de41312a67e6225bbdb2",
+      "published_sha256": "9490555061ea366c1677f97a2be8179b8bc1f13596f3de41312a67e6225bbdb2",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "aggr_property_group_percentage_data-source.pdf",
+      "original_bytes": 16432,
+      "published_bytes": 16432,
+      "original_sha256": "89a9d45196fd2cea3068400cf281e589ed646fd310e979bfa23a6a51cc05b7be",
+      "published_sha256": "89a9d45196fd2cea3068400cf281e589ed646fd310e979bfa23a6a51cc05b7be",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "aggr_property_group_percentage_data-type.pdf",
+      "original_bytes": 17604,
+      "published_bytes": 17604,
+      "original_sha256": "4f81b8f40b4532d1d24b5fceee2ad1dfe30316d3278d7776d8ef473f4391f197",
+      "published_sha256": "4f81b8f40b4532d1d24b5fceee2ad1dfe30316d3278d7776d8ef473f4391f197",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "aggr_property_group_percentage_learning-setting.pdf",
+      "original_bytes": 17373,
+      "published_bytes": 17373,
+      "original_sha256": "9e145cc47e9f1d0f7be5129fa0ad9de01ab1df889fa6a8dd618bd239a0a84046",
+      "published_sha256": "9e145cc47e9f1d0f7be5129fa0ad9de01ab1df889fa6a8dd618bd239a0a84046",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "aggr_property_group_percentage_main-topics.pdf",
+      "original_bytes": 15434,
+      "published_bytes": 15434,
+      "original_sha256": "9c3164b949ce7f530086da6c51921667c09f2f145b3b870bc71fb67768080ab4",
+      "published_sha256": "9c3164b949ce7f530086da6c51921667c09f2f145b3b870bc71fb67768080ab4",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "aggr_property_group_percentage_supervision-type.pdf",
+      "original_bytes": 15383,
+      "published_bytes": 15383,
+      "original_sha256": "2e9d8fee5fd7a86f230c324cfdc5065837700586418abb6c01d9748536813fa6",
+      "published_sha256": "2e9d8fee5fd7a86f230c324cfdc5065837700586418abb6c01d9748536813fa6",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "aggr_property_group_year.pdf",
+      "original_bytes": 21528,
+      "published_bytes": 21528,
+      "original_sha256": "c8e97870a92ad02a305730711498f962982bdaff446105311706e1af20f3be27",
+      "published_sha256": "c8e97870a92ad02a305730711498f962982bdaff446105311706e1af20f3be27",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "aggr_property_group_year_pivot.xlsx",
+      "original_bytes": 6930,
+      "published_bytes": 6930,
+      "original_sha256": "a753d74986524991691f5e92cf24b48a054d03d4c4f53f385f65052c6b86ff3f",
+      "published_sha256": "a753d74986524991691f5e92cf24b48a054d03d4c4f53f385f65052c6b86ff3f",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "aggr_property_year.xlsx",
+      "original_bytes": 16862,
+      "published_bytes": 16862,
+      "original_sha256": "58deb49dcbf4ddcaba8b6bc6272dcd473eb73852f2efd18349ee73364ffa1586",
+      "published_sha256": "58deb49dcbf4ddcaba8b6bc6272dcd473eb73852f2efd18349ee73364ffa1586",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "aggr_property_year_ai-models-dl.pdf",
+      "original_bytes": 20632,
+      "published_bytes": 20632,
+      "original_sha256": "d8cc23a737a0f85f78ac55e138296ee64da92633bfac42cd2d66a4e7caad0e4e",
+      "published_sha256": "d8cc23a737a0f85f78ac55e138296ee64da92633bfac42cd2d66a4e7caad0e4e",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "aggr_property_year_ai-models-shallow.pdf",
+      "original_bytes": 21370,
+      "published_bytes": 21370,
+      "original_sha256": "5f5f839cd19e3bafc5528786f7fcd47b8d4c11dac7f2dac4216f954897b9100d",
+      "published_sha256": "5f5f839cd19e3bafc5528786f7fcd47b8d4c11dac7f2dac4216f954897b9100d",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "aggr_property_year_application-domain.pdf",
+      "original_bytes": 20888,
+      "published_bytes": 20888,
+      "original_sha256": "646dd2ec7324ed2474e463dcf6cc52d56cc648cf7ee95d94560485be6c8a68d2",
+      "published_sha256": "646dd2ec7324ed2474e463dcf6cc52d56cc648cf7ee95d94560485be6c8a68d2",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "aggr_property_year_concerns.pdf",
+      "original_bytes": 19044,
+      "published_bytes": 19044,
+      "original_sha256": "5e0a4deba2b56f4d1f77d40e561d84399549b6c538299b04d1784704578e0fb1",
+      "published_sha256": "5e0a4deba2b56f4d1f77d40e561d84399549b6c538299b04d1784704578e0fb1",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "aggr_property_year_data-modality.pdf",
+      "original_bytes": 15570,
+      "published_bytes": 15570,
+      "original_sha256": "0a41fa0569a92dc3c4eff726e1841ffa078290579a9748ce8b47b67f873d040f",
+      "published_sha256": "0a41fa0569a92dc3c4eff726e1841ffa078290579a9748ce8b47b67f873d040f",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "aggr_property_year_data-source.pdf",
+      "original_bytes": 16370,
+      "published_bytes": 16370,
+      "original_sha256": "b1cab1da60d0fefbd415d59e77a09b58c2fa83a57ea05c6c6d2e8a2f688dafed",
+      "published_sha256": "b1cab1da60d0fefbd415d59e77a09b58c2fa83a57ea05c6c6d2e8a2f688dafed",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "aggr_property_year_data-type.pdf",
+      "original_bytes": 19607,
+      "published_bytes": 19607,
+      "original_sha256": "16c2543fe5aea0531291fe3eb3ba61f246c32bc4135253bc59eacfa6c688766f",
+      "published_sha256": "16c2543fe5aea0531291fe3eb3ba61f246c32bc4135253bc59eacfa6c688766f",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "aggr_property_year_learning-setting.pdf",
+      "original_bytes": 17939,
+      "published_bytes": 17939,
+      "original_sha256": "199b7f1b08cb3f4b5e92bed0ac8d89ba75e0321d1f4b08dcc56588bc1525d224",
+      "published_sha256": "199b7f1b08cb3f4b5e92bed0ac8d89ba75e0321d1f4b08dcc56588bc1525d224",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "aggr_property_year_main-topics.pdf",
+      "original_bytes": 15674,
+      "published_bytes": 15674,
+      "original_sha256": "2e9861788e284687737c2d9a5c85c40b7e132918217f2c966bf8ed32fe9f8903",
+      "published_sha256": "2e9861788e284687737c2d9a5c85c40b7e132918217f2c966bf8ed32fe9f8903",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "aggr_property_year_pivot.xlsx",
+      "original_bytes": 9944,
+      "published_bytes": 9944,
+      "original_sha256": "458bda40dcefd9b4b3f797f85ea5d0c986055473d62f8f40a033aee448d7779e",
+      "published_sha256": "458bda40dcefd9b4b3f797f85ea5d0c986055473d62f8f40a033aee448d7779e",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "aggr_property_year_supervision-type.pdf",
+      "original_bytes": 15883,
+      "published_bytes": 15883,
+      "original_sha256": "e9f3949d200973cab45e220ab5bdb514acecda83340cc0b09922e5df8716137d",
+      "published_sha256": "e9f3949d200973cab45e220ab5bdb514acecda83340cc0b09922e5df8716137d",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "aggr_source.xlsx",
+      "original_bytes": 6573,
+      "published_bytes": 6573,
+      "original_sha256": "37e47559abc20eaa2a954a914610e8c9462c3beea3240fa7d08c112bc6a6401c",
+      "published_sha256": "37e47559abc20eaa2a954a914610e8c9462c3beea3240fa7d08c112bc6a6401c",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "aggr_source_year.xlsx",
+      "original_bytes": 7293,
+      "published_bytes": 7293,
+      "original_sha256": "913690c252d2e4e10dcec479f4eef97f421136dab6ffde25d318ffff29592811",
+      "published_sha256": "913690c252d2e4e10dcec479f4eef97f421136dab6ffde25d318ffff29592811",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "aggr_source_year_pivot_analyzed.xlsx",
+      "original_bytes": 6597,
+      "published_bytes": 6597,
+      "original_sha256": "ee560d7653aa91a7d381003263b8ad393f8dd75168d3c66c3ebf34f55a4d691b",
+      "published_sha256": "ee560d7653aa91a7d381003263b8ad393f8dd75168d3c66c3ebf34f55a4d691b",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "aggr_source_year_pivot_relevant.xlsx",
+      "original_bytes": 6577,
+      "published_bytes": 6577,
+      "original_sha256": "a12d50847046f039a3692e96cae536675eb6c2957b60931dc30a784889548ce1",
+      "published_sha256": "a12d50847046f039a3692e96cae536675eb6c2957b60931dc30a784889548ce1",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "aggr_source_year_relevant.pdf",
+      "original_bytes": 18727,
+      "published_bytes": 18727,
+      "original_sha256": "f625d872c142ac63d23c810d5a9af284983eb3346c4bc818d2b4241702ce18a5",
+      "published_sha256": "f625d872c142ac63d23c810d5a9af284983eb3346c4bc818d2b4241702ce18a5",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "aggr_year.xlsx",
+      "original_bytes": 6275,
+      "published_bytes": 6275,
+      "original_sha256": "bbad5dfc7d0d2f932280efdcceed2808cd515acc79ff2dc607746a4c975029c2",
+      "published_sha256": "bbad5dfc7d0d2f932280efdcceed2808cd515acc79ff2dc607746a4c975029c2",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "articles.bib",
+      "original_bytes": 8399689,
+      "published_bytes": 8399692,
+      "original_sha256": "b84273e67bfb218520dc3ce191e102f926c009d912d0a8c89adb8a5bb9414a82",
+      "published_sha256": "45ad0534f47eea06cc99606b43ba2dcc6c5b89b2900e793f5b21ae47768a89a6",
+      "transformation": "contact-email removal",
+      "email_address_replacements": 1,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "articles.xlsx",
+      "original_bytes": 50349257,
+      "published_bytes": 50633256,
+      "original_sha256": "a5540ee43b07f8f0c8d478c1bb23ed481f8cbe3f878c811701b8d33f59e1a2ba",
+      "published_sha256": "7fddb4ee6d94777c5df95500b65af4ee71646577e518b2321e44ba134ac8cfa0",
+      "transformation": "contact removal (email fields/strings and explicit telephone fields)",
+      "email_address_replacements": 7696,
+      "email_column_cells_cleared": 6453,
+      "telephone_contact_replacements": 12
+    },
+    {
+      "path": "articles_invalid.xlsx",
+      "original_bytes": 15956,
+      "published_bytes": 16397,
+      "original_sha256": "e37c8652b9b6cf607b2970ef51e4e8269d5620a48f076a1ff6aec069c5711fe8",
+      "published_sha256": "b112db1bab9d947346a7556cc9f392e5491977320de37d11dc06bcf56810ad88",
+      "transformation": "contact-email removal",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 1
+    },
+    {
+      "path": "articles_parsing_errors.xlsx",
+      "original_bytes": 1668572,
+      "published_bytes": 1696404,
+      "original_sha256": "8fae76dedac7a23c4cf7a18efe7b74b9efdeea131e7a233d6c7006f5fdbd0a3a",
+      "published_sha256": "023467bd5a3dc2a59ad6e57b357c15ceac5338ef9ee88f216ccca67b22f6f586",
+      "transformation": "contact-email removal",
+      "email_address_replacements": 34,
+      "email_column_cells_cleared": 1886
+    },
+    {
+      "path": "filtered_articles.xlsx",
+      "original_bytes": 54468680,
+      "published_bytes": 55034007,
+      "original_sha256": "7c0c9a810cf1a7f92a7ddffd50504005f1e7a0c1acc001882d88573ac02e8e4a",
+      "published_sha256": "9d7b50b13c917c1cf0bb4f9c50f22ecea9b21d2645155e37e6dceb8299c50764",
+      "transformation": "contact removal (email fields/strings and explicit telephone fields)",
+      "email_address_replacements": 7057,
+      "email_column_cells_cleared": 5954,
+      "telephone_contact_replacements": 12
+    },
+    {
+      "path": "filtered_graph_all_countries.pdf",
+      "original_bytes": 43267,
+      "published_bytes": 43267,
+      "original_sha256": "19f476d4daf145b23cdd989a1f7db9a46c72a200389e05460a176ad7c84cd82a",
+      "published_sha256": "19f476d4daf145b23cdd989a1f7db9a46c72a200389e05460a176ad7c84cd82a",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "filtered_graph_all_properties.pdf",
+      "original_bytes": 123471,
+      "published_bytes": 123471,
+      "original_sha256": "4a9d4fa77b9b6eac80cf749921d904902b6cea0710c525ad698f522e45bd9c17",
+      "published_sha256": "4a9d4fa77b9b6eac80cf749921d904902b6cea0710c525ad698f522e45bd9c17",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "filtered_graph_data.xlsx",
+      "original_bytes": 2090195,
+      "published_bytes": 2089997,
+      "original_sha256": "084e03e2e48cc64c22b5c6de2e9dc92271980e6d012a2955c4e5a6d20fcbc4c3",
+      "published_sha256": "3264f5b108e8999d0262425a19e2eedeed921f500d650cacb9dbdc5b2dd3501d",
+      "transformation": "contact removal (email fields/strings and explicit telephone fields)",
+      "email_address_replacements": 18,
+      "email_column_cells_cleared": 0,
+      "telephone_contact_replacements": 4
+    },
+    {
+      "path": "filtered_graph_properties.xlsx",
+      "original_bytes": 20373,
+      "published_bytes": 20373,
+      "original_sha256": "e09e5069f5dcac63a2b167cbc587984e10a0f3ad7f5336982a630bd4ee41cea2",
+      "published_sha256": "e09e5069f5dcac63a2b167cbc587984e10a0f3ad7f5336982a630bd4ee41cea2",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "heatmap_all_properties.pdf",
+      "original_bytes": 105775,
+      "published_bytes": 105775,
+      "original_sha256": "88bdf5af0cc3daf8a5eb0f2f7e1e14ae4586021a31bfa8f7ddc9052074b9f3df",
+      "published_sha256": "88bdf5af0cc3daf8a5eb0f2f7e1e14ae4586021a31bfa8f7ddc9052074b9f3df",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "search_data_original.json",
+      "original_bytes": 12208,
+      "published_bytes": 12200,
+      "original_sha256": "4debaabdd8c363da91865ba88a2c8b5bb20607f0ac1fd1b0c48f156d40446acd",
+      "published_sha256": "1b56f0e062ae345eca868dd4f50ec3077e878c7f901ae61b521e76ef35f24402",
+      "transformation": "contact-email removal",
+      "email_address_replacements": 1,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "search_data_simple.txt",
+      "original_bytes": 11596,
+      "published_bytes": 11596,
+      "original_sha256": "c85c421dbb420eb798050ddaa424c4efcc9dabdee76c1494c0654c378486afbe",
+      "published_sha256": "c85c421dbb420eb798050ddaa424c4efcc9dabdee76c1494c0654c378486afbe",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "searched_data.json",
+      "original_bytes": 22768,
+      "published_bytes": 22760,
+      "original_sha256": "9945eb8091c2605f1f5636ff2da674807379d9fd6d2bd442d5bc2fc8fcfc7a50",
+      "published_sha256": "5da412a5ac717c10ec4ce9130d038fecc0e5198d6e30295846c7cfac672cf78d",
+      "transformation": "contact-email removal",
+      "email_address_replacements": 1,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "status.txt",
+      "original_bytes": 1037,
+      "published_bytes": 1037,
+      "original_sha256": "36a0b1290d252c73dd2b061cf0cb581467315e01e655204b034ef5772f43d525",
+      "published_sha256": "36a0b1290d252c73dd2b061cf0cb581467315e01e655204b034ef5772f43d525",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "status_long.txt",
+      "original_bytes": 67748,
+      "published_bytes": 67748,
+      "original_sha256": "23f4769cb20f1ea0514f7d2831d3e5e17f0594c9bb6169113c59c8eab751fe2f",
+      "published_sha256": "23f4769cb20f1ea0514f7d2831d3e5e17f0594c9bb6169113c59c8eab751fe2f",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    }
+  ],
+  "source_archive_file_count": 54,
+  "published_archive_file_count": 53
+}

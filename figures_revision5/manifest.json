@@ -1,0 +1,257 @@
+{
+  "files": [
+    {
+      "contact_free": {
+        "provenance": "Selected aggregate figures only; no record-level or contact fields added.",
+        "scope": "Extracted page text and document metadata; not embedded-binary forensics.",
+        "status": "no_email_addresses_detected"
+      },
+      "content_operators_after": 1672,
+      "content_operators_before": 1674,
+      "geometry": {
+        "crop_box": [
+          0.0,
+          0.0,
+          718.2748690844,
+          811.4702345422
+        ],
+        "media_box": [
+          0.0,
+          0.0,
+          718.2748690844,
+          811.4702345422
+        ],
+        "rotation": 0
+      },
+      "operation": "remove_only_two_central_TJ_operators",
+      "output": "sunburst_application-domain_ai-models-dl_reported-only.pdf",
+      "output_sha256": "8461d5ade9fa2ec4acb22fc195e3013b4e96db598c2fd01a2b776b5f4936d445",
+      "pages": 1,
+      "removed": [
+        {
+          "base_font": "DejaVuSans-Bold",
+          "cm": [
+            1.0,
+            0.0,
+            0.0,
+            1.0,
+            333.8171220422,
+            464.5868744268
+          ],
+          "font": "/F1",
+          "font_size": 16.0,
+          "operator": "TJ",
+          "operator_index": 1413,
+          "text": "2,627"
+        },
+        {
+          "base_font": "DejaVuSans",
+          "cm": [
+            1.0,
+            0.0,
+            0.0,
+            1.0,
+            340.8405595422,
+            442.1887787352
+          ],
+          "font": "/F2",
+          "font_size": 10.0,
+          "operator": "TJ",
+          "operator_index": 1424,
+          "text": "articles"
+        }
+      ],
+      "source": "taxonomy/sunburst_application-domain_ai-models-dl_reported-only.pdf",
+      "source_sha256": "0e24d82b14e871a776264c483ae83597098cc5e70d2b8d591ae80f1b904b466e"
+    },
+    {
+      "contact_free": {
+        "provenance": "Selected aggregate figures only; no record-level or contact fields added.",
+        "scope": "Extracted page text and document metadata; not embedded-binary forensics.",
+        "status": "no_email_addresses_detected"
+      },
+      "content_operators_after": 1612,
+      "content_operators_before": 1614,
+      "geometry": {
+        "crop_box": [
+          0.0,
+          0.0,
+          718.632,
+          811.6488
+        ],
+        "media_box": [
+          0.0,
+          0.0,
+          718.632,
+          811.6488
+        ],
+        "rotation": 0
+      },
+      "operation": "remove_only_two_central_TJ_operators",
+      "output": "sunburst_application-domain_data-type_reported-only.pdf",
+      "output_sha256": "62ae2754cd326d7cdb63bfceddfbeb234393f8377d68f49f74a2d3dc72ee4dd0",
+      "pages": 1,
+      "removed": [
+        {
+          "base_font": "DejaVuSans-Bold",
+          "cm": [
+            1.0,
+            0.0,
+            0.0,
+            1.0,
+            333.9956875,
+            464.5914032609
+          ],
+          "font": "/F1",
+          "font_size": 16.0,
+          "operator": "TJ",
+          "operator_index": 1353,
+          "text": "3,414"
+        },
+        {
+          "base_font": "DejaVuSans",
+          "cm": [
+            1.0,
+            0.0,
+            0.0,
+            1.0,
+            341.019125,
+            442.1874847826
+          ],
+          "font": "/F2",
+          "font_size": 10.0,
+          "operator": "TJ",
+          "operator_index": 1364,
+          "text": "articles"
+        }
+      ],
+      "source": "taxonomy/sunburst_application-domain_data-type_reported-only.pdf",
+      "source_sha256": "374e76fa87ff47df7bebacc1635f7ec315dfc3183195e9fa02042744202fcfa9"
+    },
+    {
+      "contact_free": {
+        "provenance": "Selected aggregate figures only; no record-level or contact fields added.",
+        "scope": "Extracted page text and document metadata; not embedded-binary forensics.",
+        "status": "no_email_addresses_detected"
+      },
+      "content_operators_after": 1180,
+      "content_operators_before": 1182,
+      "geometry": {
+        "crop_box": [
+          0.0,
+          0.0,
+          698.9076821526,
+          784.6178581297
+        ],
+        "media_box": [
+          0.0,
+          0.0,
+          698.9076821526,
+          784.6178581297
+        ],
+        "rotation": 0
+      },
+      "operation": "remove_only_two_central_TJ_operators",
+      "output": "sunburst_application-domain_supervision-type_reported-only.pdf",
+      "output_sha256": "1d10ba118aabbc788b386663061c5354b1d1143dd64d7bd0bde37191c7987095",
+      "pages": 1,
+      "removed": [
+        {
+          "base_font": "DejaVuSans-Bold",
+          "cm": [
+            1.0,
+            0.0,
+            0.0,
+            1.0,
+            330.0418379506,
+            463.9058358946
+          ],
+          "font": "/F1",
+          "font_size": 16.0,
+          "operator": "TJ",
+          "operator_index": 921,
+          "text": "2,481"
+        },
+        {
+          "base_font": "DejaVuSans",
+          "cm": [
+            1.0,
+            0.0,
+            0.0,
+            1.0,
+            337.0652754506,
+            442.383361173
+          ],
+          "font": "/F2",
+          "font_size": 10.0,
+          "operator": "TJ",
+          "operator_index": 932,
+          "text": "articles"
+        }
+      ],
+      "source": "taxonomy/sunburst_application-domain_supervision-type_reported-only.pdf",
+      "source_sha256": "cd9e93e13a90db01d3f92a1693159b90987a59fc3939943df90b9f21a2fc4044"
+    },
+    {
+      "contact_free": {
+        "provenance": "Selected aggregate figures only; no record-level or contact fields added.",
+        "scope": "Extracted page text and document metadata; not embedded-binary forensics.",
+        "status": "no_email_addresses_detected"
+      },
+      "geometry": {
+        "crop_box": [
+          0.0,
+          0.0,
+          1035.409259897,
+          468.736625
+        ],
+        "media_box": [
+          0.0,
+          0.0,
+          1035.409259897,
+          468.736625
+        ],
+        "rotation": 0
+      },
+      "operation": "byte_copy",
+      "output": "sankey_groups_application-domain_data-type_ai-models-dl_reported-only.pdf",
+      "output_sha256": "e07dfb3960dbf29b303f65808ca9b0f78b1a1400fc8f20112f3ae93f7fa846e6",
+      "pages": 1,
+      "source": "sankey_property_groups/sankey_groups_application-domain_data-type_ai-models-dl_reported-only.pdf",
+      "source_sha256": "e07dfb3960dbf29b303f65808ca9b0f78b1a1400fc8f20112f3ae93f7fa846e6"
+    },
+    {
+      "contact_free": {
+        "provenance": "Selected aggregate figures only; no record-level or contact fields added.",
+        "scope": "Extracted page text and document metadata; not embedded-binary forensics.",
+        "status": "no_email_addresses_detected"
+      },
+      "geometry": {
+        "crop_box": [
+          0.0,
+          0.0,
+          1035.5619613188,
+          468.736625
+        ],
+        "media_box": [
+          0.0,
+          0.0,
+          1035.5619613188,
+          468.736625
+        ],
+        "rotation": 0
+      },
+      "operation": "byte_copy",
+      "output": "sankey_groups_application-domain_data-type_ai-models-shallow_reported-only.pdf",
+      "output_sha256": "b7204f84dbf828d96c920df2efe789abd6e9dc11992f316aa332d5b2f197cb14",
+      "pages": 1,
+      "source": "sankey_property_groups/sankey_groups_application-domain_data-type_ai-models-shallow_reported-only.pdf",
+      "source_sha256": "b7204f84dbf828d96c920df2efe789abd6e9dc11992f316aa332d5b2f197cb14"
+    }
+  ],
+  "float_write_precision": 17,
+  "provenance": "Presentation-only derivatives of selected aggregate taxonomy/Sankey PDFs. No data, taxonomy, subset coverage, or article counts recomputed. Original metadata retained; creation dates belong to the source PDFs.",
+  "pypdf_version": "6.21.4",
+  "schema_version": 1,
+  "script_sha256": "332188c757151d9f1c76a0ce41f8a6f3fe604faf7208d2831eb05485a3f33ab4"
+}

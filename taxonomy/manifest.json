@@ -1,0 +1,260 @@
+{
+  "snapshot_id": "overleaf-taxonomy-f381c3e",
+  "source_manuscript_commit": "f381c3ecba545b9248718c5871f924d9d3e0ab42",
+  "artifact_role": "author-supplied supplemental output; generation source not included in this deposit",
+  "replaces_deposited_paths": false,
+  "prior_bytes_preserved_by_git_history": false,
+  "files": [
+    {
+      "path": "mindmap.pdf",
+      "original_bytes": 36120,
+      "published_bytes": 36120,
+      "original_sha256": "ade03e771e8ecb3131b17e1cda774a6a3bfd38f0d609e35902446a756673d871",
+      "published_sha256": "ade03e771e8ecb3131b17e1cda774a6a3bfd38f0d609e35902446a756673d871",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "sunburst_application-domain_ai-models-dl.pdf",
+      "original_bytes": 38996,
+      "published_bytes": 38996,
+      "original_sha256": "2675387e7586d534bed5abf24e656c896abc4ff35c1ec15fb240a261fefb12d7",
+      "published_sha256": "2675387e7586d534bed5abf24e656c896abc4ff35c1ec15fb240a261fefb12d7",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "sunburst_application-domain_ai-models-dl_reported-only.pdf",
+      "original_bytes": 39141,
+      "published_bytes": 39141,
+      "original_sha256": "0e24d82b14e871a776264c483ae83597098cc5e70d2b8d591ae80f1b904b466e",
+      "published_sha256": "0e24d82b14e871a776264c483ae83597098cc5e70d2b8d591ae80f1b904b466e",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "sunburst_application-domain_concerns.pdf",
+      "original_bytes": 39101,
+      "published_bytes": 39101,
+      "original_sha256": "1f63f4b7d5f3a100ff59dad7af7ae6f03461644f3b0af9db21647837c8d526b3",
+      "published_sha256": "1f63f4b7d5f3a100ff59dad7af7ae6f03461644f3b0af9db21647837c8d526b3",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "sunburst_application-domain_concerns_reported-only.pdf",
+      "original_bytes": 38127,
+      "published_bytes": 38127,
+      "original_sha256": "39267dece2266f70ba40313238490b56cb4c87a7dce758cd12e21d331b54af99",
+      "published_sha256": "39267dece2266f70ba40313238490b56cb4c87a7dce758cd12e21d331b54af99",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "sunburst_application-domain_data-source.pdf",
+      "original_bytes": 34311,
+      "published_bytes": 34311,
+      "original_sha256": "bd4be3b2951c046bfeaf39f898cfd8ea6300afa9b3300d73993ffe3094b1fc58",
+      "published_sha256": "bd4be3b2951c046bfeaf39f898cfd8ea6300afa9b3300d73993ffe3094b1fc58",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "sunburst_application-domain_data-source_reported-only.pdf",
+      "original_bytes": 32311,
+      "published_bytes": 32311,
+      "original_sha256": "bb27eaf254c9441d320622d0fffb71435c943b03e318573456e89d225af55071",
+      "published_sha256": "bb27eaf254c9441d320622d0fffb71435c943b03e318573456e89d225af55071",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "sunburst_application-domain_data-type.pdf",
+      "original_bytes": 38418,
+      "published_bytes": 38418,
+      "original_sha256": "87d9c9a8e5cb3bc1bf8889f7e5b295a71729ef40728a329eedbb1544ab64cb06",
+      "published_sha256": "87d9c9a8e5cb3bc1bf8889f7e5b295a71729ef40728a329eedbb1544ab64cb06",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "sunburst_application-domain_data-type_reported-only.pdf",
+      "original_bytes": 38626,
+      "published_bytes": 38626,
+      "original_sha256": "374e76fa87ff47df7bebacc1635f7ec315dfc3183195e9fa02042744202fcfa9",
+      "published_sha256": "374e76fa87ff47df7bebacc1635f7ec315dfc3183195e9fa02042744202fcfa9",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "sunburst_application-domain_supervision-type.pdf",
+      "original_bytes": 35859,
+      "published_bytes": 35859,
+      "original_sha256": "119a3c7ca6a22135faa4d3e4a44c993cc44e534eec797abc481ef0342fccd577",
+      "published_sha256": "119a3c7ca6a22135faa4d3e4a44c993cc44e534eec797abc481ef0342fccd577",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "sunburst_application-domain_supervision-type_reported-only.pdf",
+      "original_bytes": 34531,
+      "published_bytes": 34531,
+      "original_sha256": "cd9e93e13a90db01d3f92a1693159b90987a59fc3939943df90b9f21a2fc4044",
+      "published_sha256": "cd9e93e13a90db01d3f92a1693159b90987a59fc3939943df90b9f21a2fc4044",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "sunburst_data-source_ai-models-shallow.pdf",
+      "original_bytes": 30833,
+      "published_bytes": 30833,
+      "original_sha256": "bafd13ca7e474570ac544cce2699c7bb02d3e2671c35be82a34b7218a7e45afa",
+      "published_sha256": "bafd13ca7e474570ac544cce2699c7bb02d3e2671c35be82a34b7218a7e45afa",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "sunburst_data-source_ai-models-shallow_reported-only.pdf",
+      "original_bytes": 30509,
+      "published_bytes": 30509,
+      "original_sha256": "bce141e53c82e7e3668f3d4b50e251c7a38c7a78590b9eaf451ac77e722362f4",
+      "published_sha256": "bce141e53c82e7e3668f3d4b50e251c7a38c7a78590b9eaf451ac77e722362f4",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "sunburst_data-source_data-type.pdf",
+      "original_bytes": 28699,
+      "published_bytes": 28699,
+      "original_sha256": "46500756bcf517d6bde01514bac6e4fd61bf937f9482e088266221b079a8d18b",
+      "published_sha256": "46500756bcf517d6bde01514bac6e4fd61bf937f9482e088266221b079a8d18b",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "sunburst_data-source_data-type_reported-only.pdf",
+      "original_bytes": 28548,
+      "published_bytes": 28548,
+      "original_sha256": "3aa8f3caa715f8feec9764f44a28178fa2b756f09429da99a63ccd4a7da14960",
+      "published_sha256": "3aa8f3caa715f8feec9764f44a28178fa2b756f09429da99a63ccd4a7da14960",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "sunburst_data-type_ai-models-dl.pdf",
+      "original_bytes": 37056,
+      "published_bytes": 37056,
+      "original_sha256": "b4662a7f2c94c988fe56534bc6c8982e0cef2d2b132570a6eb131f7fd380877e",
+      "published_sha256": "b4662a7f2c94c988fe56534bc6c8982e0cef2d2b132570a6eb131f7fd380877e",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "sunburst_data-type_ai-models-dl_reported-only.pdf",
+      "original_bytes": 36349,
+      "published_bytes": 36349,
+      "original_sha256": "5ca77098e428dcf69835cc90cb5683193b57bb7c35ae4f1a766984f5049e26db",
+      "published_sha256": "5ca77098e428dcf69835cc90cb5683193b57bb7c35ae4f1a766984f5049e26db",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "sunburst_data-type_supervision-type.pdf",
+      "original_bytes": 32925,
+      "published_bytes": 32925,
+      "original_sha256": "7fcc326f218e5659c8e51f5305a6c5d473a0d3b84a4bb53f4333287ad64b5d2f",
+      "published_sha256": "7fcc326f218e5659c8e51f5305a6c5d473a0d3b84a4bb53f4333287ad64b5d2f",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "sunburst_data-type_supervision-type_reported-only.pdf",
+      "original_bytes": 31924,
+      "published_bytes": 31924,
+      "original_sha256": "42c6a2c72ac4d324dc11626fbee2202b4dd301ca8241df56574e83027bcbd542",
+      "published_sha256": "42c6a2c72ac4d324dc11626fbee2202b4dd301ca8241df56574e83027bcbd542",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "sunburst_main-topics_application-domain.pdf",
+      "original_bytes": 30856,
+      "published_bytes": 30856,
+      "original_sha256": "9b7052e8187a3a9ba3f3c5090fe8e65c2a65cf1e5537824888841f21ff535e56",
+      "published_sha256": "9b7052e8187a3a9ba3f3c5090fe8e65c2a65cf1e5537824888841f21ff535e56",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "sunburst_main-topics_application-domain_reported-only.pdf",
+      "original_bytes": 31018,
+      "published_bytes": 31018,
+      "original_sha256": "f4da5edc3d487b554ba7147a39084ead5634cbce2cc3ae8fe8bd19f9c469fb29",
+      "published_sha256": "f4da5edc3d487b554ba7147a39084ead5634cbce2cc3ae8fe8bd19f9c469fb29",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "sunburst_supervision-type_ai-models-dl.pdf",
+      "original_bytes": 31273,
+      "published_bytes": 31273,
+      "original_sha256": "0d9eb2017118a64a3ee664759124c105b0e68ece5e8939dfdd1cdc2790fa1f6b",
+      "published_sha256": "0d9eb2017118a64a3ee664759124c105b0e68ece5e8939dfdd1cdc2790fa1f6b",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "sunburst_supervision-type_ai-models-dl_reported-only.pdf",
+      "original_bytes": 30946,
+      "published_bytes": 30946,
+      "original_sha256": "6833e0b73071768487277233cd8baecda5b6849bc49cdec8a3d502210ead975c",
+      "published_sha256": "6833e0b73071768487277233cd8baecda5b6849bc49cdec8a3d502210ead975c",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "sunburst_supervision-type_ai-models-shallow.pdf",
+      "original_bytes": 31880,
+      "published_bytes": 31880,
+      "original_sha256": "876e4e2da64e76149c6a3874e559c42a5605be7828a8be9716d886be2ff81092",
+      "published_sha256": "876e4e2da64e76149c6a3874e559c42a5605be7828a8be9716d886be2ff81092",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    },
+    {
+      "path": "sunburst_supervision-type_ai-models-shallow_reported-only.pdf",
+      "original_bytes": 31597,
+      "published_bytes": 31597,
+      "original_sha256": "99d9ffaa3bd10c333950329867e86452ebc8eaee1300ace0f2dc6c5fbad8039f",
+      "published_sha256": "99d9ffaa3bd10c333950329867e86452ebc8eaee1300ace0f2dc6c5fbad8039f",
+      "transformation": "unchanged",
+      "email_address_replacements": 0,
+      "email_column_cells_cleared": 0
+    }
+  ],
+  "published_archive_file_count": 25
+}

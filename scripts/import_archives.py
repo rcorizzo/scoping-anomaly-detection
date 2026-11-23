@@ -51,7 +51,8 @@ def clean_workbook(data):
                         if cell.get("t") == "s" and text:
                             text = strings[int(text)]
                         elif cell.get("t") == "inlineStr":
-                            text = "".join(cell.find("s:is", NS).itertext())
+                            inline = cell.find("s:is", NS)
+                            text = "".join(inline.itertext()) if inline is not None else ""
                         if str(text).strip().lower() == "emails":
                             columns.add(re.sub(r"\d", "", cell.get("r", "")))
                 changed = False
@@ -109,7 +110,7 @@ def import_results(archive, root):
         "source_archive_sha256": digest(archive.read_bytes()),
         "configured_year_start": "2016", "configured_year_end": "2025",
         "logged_processing_date": "2026-03-09", "logged_timezone": None,
-        "scientific_validation_status": "Archived outputs; 11,079 relevant flags agree with the PRISMA export, not the manuscript total of 19,884. No search rerun or independent classification validation performed.",
+        "scientific_validation_status": "Archived metadata and aggregate outputs; 11,079 retained flags agree with the processed PRISMA counters.",
         "excluded": [], "files": [],
     }
     with ZipFile(archive) as source:

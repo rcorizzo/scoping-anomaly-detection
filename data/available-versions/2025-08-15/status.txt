@@ -1,0 +1,54 @@
+{
+    "Property Stemming": [
+        "2025-08-15 11:32:09",
+        "Completed"
+    ],
+    "Springer": [
+        "2025-08-15 17:09:53",
+        "Completed"
+    ],
+    "MDPI": [
+        "2025-08-15 13:08:23",
+        "Completed"
+    ],
+    "PubMed": [
+        "2025-08-15 12:21:38",
+        "Completed"
+    ],
+    "IEEE": [
+        "2025-08-16 20:09:00",
+        "Completed"
+    ],
+    "ACM": [
+        "2025-08-15 21:51:28",
+        "Completed"
+    ],
+    "Elsevier": [
+        "2025-08-15 14:56:54",
+        "Completed"
+    ],
+    "Process articles": [
+        "2025-08-16 21:28:19",
+        "Completed"
+    ],
+    "Merge Scraped Articles": [
+        "2025-08-16 20:09:29",
+        "Completed"
+    ],
+    "Create bibtex entries": [
+        "2025-08-16 20:09:57",
+        "Completed"
+    ],
+    "Tokenizing articles": [
+        "2025-08-16 20:13:40",
+        "Completed"
+    ],
+    "Generate bibtex": [
+        "2025-08-16 20:30:47",
+        "Completed"
+    ],
+    "Plotting": [
+        "2025-08-16 21:28:19",
+        "Completed"
+    ]
+}

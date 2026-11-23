@@ -14,7 +14,7 @@ The results are available in **[data/2026-03-09/](data/2026-03-09/)**. The direc
 | Duplicates removed | 3,477 |
 | After duplicate removal | 32,900 |
 | Outside the publication period | 1,015 |
-| Incomplete metadata | 15 |
+| Other preprocessing exclusions | 15 |
 | Assessed by the automated eligibility filter | 31,870 |
 | Excluded by the eligibility filter | 20,791 |
 | **Retained for descriptive mapping** | **11,079** |
@@ -41,10 +41,13 @@ The manuscript analysis is available in:
 - **[revision_data/reviewer2/](revision_data/reviewer2/)**: the retained-record tag table, numerical CSV tables, generated LaTeX summaries, and analysis manifests.
 - **[heatmaps_corrected/](heatmaps_corrected/)**: 45 additional pairwise co-occurrence heatmaps and their count workbook.
 - **[figures_revision4/](figures_revision4/)**: the manuscript's automated record-flow diagram source.
+- **[figures_revision5/](figures_revision5/)**: the selected domain/data/model Sankey diagrams and domain/model, domain/data, and domain/supervision sunbursts, with presentation provenance.
+
+The [evidence guide](docs/evidence-guide.md) provides a single index to result versions, configuration files, logs, source code, and supplemental visualizations.
 
 Each annual category figure separates absolute record counts, prevalence among all retained records in that year, and the composition of category assignments. The three manuscript heatmaps show both record counts and percentages of all retained records with the corresponding domain tag.
 
-**Manuscript reconciliation is completed for the retained total, publication window, and deposited analytical outputs.** The manuscript and response letter use 11,079 retained records and 2016--2025. The 11 active manuscript plot PDFs, frozen analysis input, and generated analysis tables match this repository by SHA-256. The verification inventory is available in [docs/manuscript-reconciliation.json](docs/manuscript-reconciliation.json).
+**Manuscript reconciliation covers the retained total, publication window, and named analytical assets.** The manuscript and response letter use 11,079 retained records and 2016--2025. The 11 core plot PDFs, five selected cross-sectional PDFs, frozen analysis input, generated analysis tables, and record-flow source match the manuscript checkout by SHA-256. The verification inventory identifies the checked files in [docs/manuscript-reconciliation.json](docs/manuscript-reconciliation.json).
 
 ## 3. Reproduce the Analysis Figures
 
@@ -54,13 +57,15 @@ Use Python 3.12 and the pinned scientific packages:
 git clone https://github.com/rcorizzo/scoping-anomaly-detection.git
 cd scoping-anomaly-detection
 python3 -m venv .venv-revision
-.venv-revision/bin/python -m pip install -r scripts/requirements-revision.txt
+.venv-revision/bin/python -m pip install -r scripts/requirements-revision.txt -r scripts/requirements-selected-figures.txt
 .venv-revision/bin/python scripts/revision_analysis.py
 .venv-revision/bin/python scripts/revision_analysis.py --verify-only
 .venv-revision/bin/python -m unittest discover -s scripts -p 'test_*.py' -v
 ```
 
 The offline analysis reads the frozen, contact-free record/tag table and generates the figures, tables, and manuscript summaries. See the [analysis documentation](revision_data/reviewer2/README.md) for input reconstruction and counting rules.
+
+For the selected supplemental presentation files, install `scripts/requirements-selected-figures.txt` and run `python scripts/prepare_selected_cross_sections.py`. This retains the original sunbursts and creates derivatives without their redundant central labels; sector geometry, percentages, and legend values are preserved. The selected Sankey files are copied unchanged.
 
 ## 4. Toolkit Source
 

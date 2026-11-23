@@ -113,7 +113,7 @@ def main():
     parser.add_argument("--snapshot", type=Path, help="Verify one snapshot directory")
     args = parser.parse_args()
     folders = [args.snapshot] if args.snapshot else sorted(
-        path.parent for path in (ROOT / "data").glob("*/manifest.json")
+        path.parent for path in (ROOT / "data").rglob("manifest.json")
     )
     if not args.snapshot and (ROOT / "toolkit" / "manifest.json").exists():
         folders.append(ROOT / "toolkit")
