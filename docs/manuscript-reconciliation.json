@@ -1,6 +1,6 @@
 {
   "status": "completed",
-  "scope": "Retained total, 2016--2025 publication window, 11 core and five selected plot PDFs, frozen analysis input, generated tables, and record-flow source",
+  "scope": "Retained total and 2016--2025 publication window; 16 current presentation PDFs; frozen input, nine numerical tables and record-flow source",
   "retained_records": 11079,
   "publication_period": {
     "start": "2016-01-01",
@@ -12,69 +12,69 @@
   "files": [
     {
       "kind": "manuscript_figure",
-      "path": "figures_revision2/annual-application-domains.pdf",
-      "sha256": "c0389278b5f7c4e44cbf12a7e4d8bee4f45789c035e66b52ea350777cd64fa5a",
-      "manuscript_sha256": "c0389278b5f7c4e44cbf12a7e4d8bee4f45789c035e66b52ea350777cd64fa5a"
+      "path": "figures_revision6/annual-application-domains.pdf",
+      "sha256": "3058a1fc9726b89e7539879bb07a8acdc87d621c4de25c65955a738c3bbeeafe",
+      "manuscript_sha256": "3058a1fc9726b89e7539879bb07a8acdc87d621c4de25c65955a738c3bbeeafe"
     },
     {
       "kind": "manuscript_figure",
-      "path": "figures_revision2/annual-concerns.pdf",
-      "sha256": "ccbd69dfe01c473882ee9ae62548e67cb98f1fff7e3a1d730389911c52562b63",
-      "manuscript_sha256": "ccbd69dfe01c473882ee9ae62548e67cb98f1fff7e3a1d730389911c52562b63"
+      "path": "figures_revision6/annual-concerns.pdf",
+      "sha256": "9878beb53480826561cfea6334653a079481201e83b2b637ab297594a47bbbe3",
+      "manuscript_sha256": "9878beb53480826561cfea6334653a079481201e83b2b637ab297594a47bbbe3"
     },
     {
       "kind": "manuscript_figure",
-      "path": "figures_revision2/annual-data-types.pdf",
-      "sha256": "6007860695022d8ad0c522a34f1ac053a345108e5d0bb0e223afd8b89380d897",
-      "manuscript_sha256": "6007860695022d8ad0c522a34f1ac053a345108e5d0bb0e223afd8b89380d897"
+      "path": "figures_revision6/annual-data-types.pdf",
+      "sha256": "bbbc6ad6ee075e5b3e2ffbd2ddbc64652369153024bc3ed0151249b34b52fa9b",
+      "manuscript_sha256": "bbbc6ad6ee075e5b3e2ffbd2ddbc64652369153024bc3ed0151249b34b52fa9b"
     },
     {
       "kind": "manuscript_figure",
-      "path": "figures_revision2/annual-deep-models.pdf",
-      "sha256": "1cb777f9e0d93d33b70e50164fac00e20e7adae9a96d3b4a8bba2e91a6d14e8a",
-      "manuscript_sha256": "1cb777f9e0d93d33b70e50164fac00e20e7adae9a96d3b4a8bba2e91a6d14e8a"
+      "path": "figures_revision6/annual-deep-models.pdf",
+      "sha256": "bbcf77b0b40bfd2fab2d5ab3fba165c93864c08dcf78ee7464843684e48f4a69",
+      "manuscript_sha256": "bbcf77b0b40bfd2fab2d5ab3fba165c93864c08dcf78ee7464843684e48f4a69"
     },
     {
       "kind": "manuscript_figure",
-      "path": "figures_revision2/annual-learning-settings.pdf",
-      "sha256": "95d411493daeb5b8aadb2b5dfaa41b4ee353b145e1180adc785e6b88900f3c57",
-      "manuscript_sha256": "95d411493daeb5b8aadb2b5dfaa41b4ee353b145e1180adc785e6b88900f3c57"
+      "path": "figures_revision6/annual-learning-settings.pdf",
+      "sha256": "9c89f88ffd114bf4c900ac55f8751b67cfce9ec15c575b99d22cf65eb7978aa9",
+      "manuscript_sha256": "9c89f88ffd114bf4c900ac55f8751b67cfce9ec15c575b99d22cf65eb7978aa9"
     },
     {
       "kind": "manuscript_figure",
-      "path": "figures_revision2/annual-shallow-models.pdf",
-      "sha256": "76a76f18c4a4eccfef3180f53dafda783c8ed1c9c851140d7abd90f30a11a6a6",
-      "manuscript_sha256": "76a76f18c4a4eccfef3180f53dafda783c8ed1c9c851140d7abd90f30a11a6a6"
+      "path": "figures_revision6/annual-shallow-models.pdf",
+      "sha256": "66ee51657289c07952bb92214e4e7fd7f781320d84f21f87cb723571fc824bec",
+      "manuscript_sha256": "66ee51657289c07952bb92214e4e7fd7f781320d84f21f87cb723571fc824bec"
     },
     {
       "kind": "manuscript_figure",
-      "path": "figures_revision2/annual-sources.pdf",
-      "sha256": "5dc3149daa214329e736205cc160f378598caf1974001a34bca310e8e50b7983",
-      "manuscript_sha256": "5dc3149daa214329e736205cc160f378598caf1974001a34bca310e8e50b7983"
+      "path": "figures_revision6/annual-sources.pdf",
+      "sha256": "eadf595d1ae533769700d23760b8ddc821714f8626f62dbcf577f70ce5df543c",
+      "manuscript_sha256": "eadf595d1ae533769700d23760b8ddc821714f8626f62dbcf577f70ce5df543c"
     },
     {
       "kind": "manuscript_figure",
-      "path": "figures_revision2/annual-supervision-types.pdf",
-      "sha256": "fa5797965ae502552f58112f23c11b6c877f1c21904f135c5b4cac8c12b5cff1",
-      "manuscript_sha256": "fa5797965ae502552f58112f23c11b6c877f1c21904f135c5b4cac8c12b5cff1"
+      "path": "figures_revision6/annual-supervision-types.pdf",
+      "sha256": "72edaac66f316601b83b2bfe4ef285e340e32c15acb4acd0432575c03f762ea2",
+      "manuscript_sha256": "72edaac66f316601b83b2bfe4ef285e340e32c15acb4acd0432575c03f762ea2"
     },
     {
       "kind": "manuscript_figure",
-      "path": "figures_revision2/cross-domain-concerns.pdf",
-      "sha256": "9eae441879ebd52978b1701a13beb1963de6808ad0d7a3112b2938c97d64ab8b",
-      "manuscript_sha256": "9eae441879ebd52978b1701a13beb1963de6808ad0d7a3112b2938c97d64ab8b"
+      "path": "figures_revision6/cross-domain-concerns.pdf",
+      "sha256": "4250cb1db30c6667db6c25bde64e3b2a93ab2ee5ea3f0b66e6bfd1b29d291d43",
+      "manuscript_sha256": "4250cb1db30c6667db6c25bde64e3b2a93ab2ee5ea3f0b66e6bfd1b29d291d43"
     },
     {
       "kind": "manuscript_figure",
-      "path": "figures_revision2/cross-domain-data-types.pdf",
-      "sha256": "02c8918071bf14bd7174a6d2c7ddc75bc3ee8187c966667052545ace4064ecdf",
-      "manuscript_sha256": "02c8918071bf14bd7174a6d2c7ddc75bc3ee8187c966667052545ace4064ecdf"
+      "path": "figures_revision6/cross-domain-data-types.pdf",
+      "sha256": "65d529b5c1556c2f148f74c34129bf19d145886a476bcb5df9250a7dc8b46ecf",
+      "manuscript_sha256": "65d529b5c1556c2f148f74c34129bf19d145886a476bcb5df9250a7dc8b46ecf"
     },
     {
       "kind": "manuscript_figure",
-      "path": "figures_revision2/cross-domain-deep-models.pdf",
-      "sha256": "bf4992ecbe85b1c5067b9ed40b3d81fb8ce478eb425cfcb0ccef69760063bdec",
-      "manuscript_sha256": "bf4992ecbe85b1c5067b9ed40b3d81fb8ce478eb425cfcb0ccef69760063bdec"
+      "path": "figures_revision6/cross-domain-deep-models.pdf",
+      "sha256": "74960e47240b12310c8e52d044ea3d8d065641d7dc0d4db0eb9b14cc0f2cc3ff",
+      "manuscript_sha256": "74960e47240b12310c8e52d044ea3d8d065641d7dc0d4db0eb9b14cc0f2cc3ff"
     },
     {
       "kind": "analysis_input",
@@ -144,33 +144,33 @@
     },
     {
       "kind": "selected_manuscript_figure",
-      "path": "figures_revision5/sankey_groups_application-domain_data-type_ai-models-dl_reported-only.pdf",
-      "sha256": "e07dfb3960dbf29b303f65808ca9b0f78b1a1400fc8f20112f3ae93f7fa846e6",
-      "manuscript_sha256": "e07dfb3960dbf29b303f65808ca9b0f78b1a1400fc8f20112f3ae93f7fa846e6"
+      "path": "figures_revision6/sankey_groups_application-domain_data-type_ai-models-dl_reported-only.pdf",
+      "sha256": "10d99cfb3af112e13dd19d367d819273d5476f9b5ce7ff16d86cb7249a7bd805",
+      "manuscript_sha256": "10d99cfb3af112e13dd19d367d819273d5476f9b5ce7ff16d86cb7249a7bd805"
     },
     {
       "kind": "selected_manuscript_figure",
-      "path": "figures_revision5/sankey_groups_application-domain_data-type_ai-models-shallow_reported-only.pdf",
-      "sha256": "b7204f84dbf828d96c920df2efe789abd6e9dc11992f316aa332d5b2f197cb14",
-      "manuscript_sha256": "b7204f84dbf828d96c920df2efe789abd6e9dc11992f316aa332d5b2f197cb14"
+      "path": "figures_revision6/sankey_groups_application-domain_data-type_ai-models-shallow_reported-only.pdf",
+      "sha256": "e333dc04a8cd867be45e5ca39e8703705ca07b283dfdf005e4c950538cdbd3db",
+      "manuscript_sha256": "e333dc04a8cd867be45e5ca39e8703705ca07b283dfdf005e4c950538cdbd3db"
     },
     {
       "kind": "selected_manuscript_figure",
-      "path": "figures_revision5/sunburst_application-domain_ai-models-dl_reported-only.pdf",
-      "sha256": "8461d5ade9fa2ec4acb22fc195e3013b4e96db598c2fd01a2b776b5f4936d445",
-      "manuscript_sha256": "8461d5ade9fa2ec4acb22fc195e3013b4e96db598c2fd01a2b776b5f4936d445"
+      "path": "figures_revision6/sunburst_application-domain_ai-models-dl_reported-only.pdf",
+      "sha256": "0b5f69b5b9044a8c765b8b1b44ab4e96cebd2064196ca1925ff4067232ca3c11",
+      "manuscript_sha256": "0b5f69b5b9044a8c765b8b1b44ab4e96cebd2064196ca1925ff4067232ca3c11"
     },
     {
       "kind": "selected_manuscript_figure",
-      "path": "figures_revision5/sunburst_application-domain_data-type_reported-only.pdf",
-      "sha256": "62ae2754cd326d7cdb63bfceddfbeb234393f8377d68f49f74a2d3dc72ee4dd0",
-      "manuscript_sha256": "62ae2754cd326d7cdb63bfceddfbeb234393f8377d68f49f74a2d3dc72ee4dd0"
+      "path": "figures_revision6/sunburst_application-domain_data-type_reported-only.pdf",
+      "sha256": "8c648657988bb4fa980ada7f9d23ce8820d8804dfca34b78d415d639dab78e6e",
+      "manuscript_sha256": "8c648657988bb4fa980ada7f9d23ce8820d8804dfca34b78d415d639dab78e6e"
     },
     {
       "kind": "selected_manuscript_figure",
-      "path": "figures_revision5/sunburst_application-domain_supervision-type_reported-only.pdf",
-      "sha256": "1d10ba118aabbc788b386663061c5354b1d1143dd64d7bd0bde37191c7987095",
-      "manuscript_sha256": "1d10ba118aabbc788b386663061c5354b1d1143dd64d7bd0bde37191c7987095"
+      "path": "figures_revision6/sunburst_application-domain_supervision-type_reported-only.pdf",
+      "sha256": "676e0b337b4dd9be08d6498a25560ed3c2405bae3399c8d4b572c2df9902b7df",
+      "manuscript_sha256": "676e0b337b4dd9be08d6498a25560ed3c2405bae3399c8d4b572c2df9902b7df"
     }
   ],
   "corrected_pairwise_heatmaps": {
@@ -181,9 +181,16 @@
     "verification_scope": "Numeric workbook cells; supplemental PDF geometry and labels are supplied artifacts.",
     "source_manuscript_commit": "f381c3ecba545b9248718c5871f924d9d3e0ab42"
   },
-  "manuscript_base_commit": "f381c3ecba545b9248718c5871f924d9d3e0ab42",
-  "verification_date": "2026-11-23",
+  "manuscript_base_commit": "49f5beeb2468463dc1a40fe3d48877d0da17eac6",
+  "verification_date": "2026-11-26",
   "revision_identity": "File hashes identify the revised manuscript assets before its final commit.",
   "core_manuscript_figures": 11,
-  "selected_manuscript_figures": 5
+  "selected_manuscript_figures": 5,
+  "presentation_manifest": "figures_revision6/manifest.json",
+  "presentation_manifest_sha256": "dfcf5e01ea7cff49c36b49dbaa28c536bac3dfcbfdd12e7a7eacdd3b086c6d88",
+  "presentation_verification": "docs/presentation-verification.json",
+  "preserved_previous_plot_directories": [
+    "figures_revision2",
+    "figures_revision5"
+  ]
 }

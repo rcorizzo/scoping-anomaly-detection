@@ -10,6 +10,15 @@ The source deposit is fixed at [commit `6673b47`](https://github.com/rcorizzo/sc
 
 ## 2. Regeneration
 
+The current manuscript views are in `figures_revision6/`. They show annual counts and assignment composition, restyle the three domain-normalized heatmaps, and crop selected sunburst/Sankey page bounds. Publication prevalences and all other numerical outputs remain unchanged. With the pinned analysis and PDF requirements installed, run:
+
+```bash
+.venv-revision/bin/python scripts/revision_presentation.py
+.venv-revision/bin/python scripts/revision_presentation.py --verify-only
+```
+
+The commands below reproduce the preserved three-panel package in `figures_revision2/`.
+
 Use Python 3.12 and the pinned packages. From the repository root:
 
 ```bash

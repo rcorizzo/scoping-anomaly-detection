@@ -1,0 +1,21 @@
+{
+  "verification_date": "2026-11-26",
+  "retained_records": 11079,
+  "annual_count_and_share_values_checked": 1040,
+  "annual_two_panel_pdfs": 8,
+  "heatmap_count_percentage_cells_checked": 168,
+  "heatmap_display_range_pct": [
+    0,
+    25
+  ],
+  "cropped_pdfs": 5,
+  "vector_operations_unchanged": true,
+  "footers_outside_visible_page": true,
+  "old_plot_versions_unchanged": true,
+  "unchanged_numerical_tables": 9,
+  "reviewer_quotes_preserved": 51,
+  "citation_commands_preserved": true,
+  "declarations_preserved": true,
+  "presentation_manifest_sha256": "dfcf5e01ea7cff49c36b49dbaa28c536bac3dfcbfdd12e7a7eacdd3b086c6d88",
+  "regression_tests_passed": 38
+}

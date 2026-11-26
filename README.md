@@ -37,15 +37,16 @@ The results directory includes record-level exports, search configurations, proc
 
 The manuscript analysis is available in:
 
-- **[figures_revision2/](figures_revision2/)**: 11 manuscript figures as vector PDFs and PNG previews: seven annual category plots, one source-attribution plot, and three domain cross-sections.
+- **[figures_revision6/](figures_revision6/)**: the current 16 manuscript views: eight compact annual plots, three restyled domain heatmaps, three cropped sunbursts, and two cropped Sankeys.
+- **[figures_revision2/](figures_revision2/)**: the preserved three-panel annual plots and original domain-normalized heatmaps.
 - **[revision_data/reviewer2/](revision_data/reviewer2/)**: the retained-record tag table, numerical CSV tables, generated LaTeX summaries, and analysis manifests.
 - **[heatmaps_corrected/](heatmaps_corrected/)**: 45 additional pairwise co-occurrence heatmaps and their count workbook.
 - **[figures_revision4/](figures_revision4/)**: the manuscript's automated record-flow diagram source.
-- **[figures_revision5/](figures_revision5/)**: the selected domain/data/model Sankey diagrams and domain/model, domain/data, and domain/supervision sunbursts, with presentation provenance.
+- **[figures_revision5/](figures_revision5/)**: uncropped selected Sankeys and center-label-free sunbursts, retained as the sources of the cropped views.
 
 The [evidence guide](docs/evidence-guide.md) provides a single index to result versions, configuration files, logs, source code, and supplemental visualizations.
 
-Each annual category figure separates absolute record counts, prevalence among all retained records in that year, and the composition of category assignments. The three manuscript heatmaps show both record counts and percentages of all retained records with the corresponding domain tag.
+Current annual figures show record counts and assignment composition. The separate publication-prevalence panel is omitted, but all prevalence values remain in `annual.csv`. Assignment shares are not percentages of distinct records. The three domain heatmaps retain counts and within-domain publication percentages, with a common 0--25% color display range. The sunburst/Sankey crops remove embedded gray footnotes and surplus margins without changing vector content; the manuscript captions retain the counting definitions.
 
 **Manuscript reconciliation covers the retained total, publication window, and named analytical assets.** The manuscript and response letter use 11,079 retained records and 2016--2025. The 11 core plot PDFs, five selected cross-sectional PDFs, frozen analysis input, generated analysis tables, and record-flow source match the manuscript checkout by SHA-256. The verification inventory identifies the checked files in [docs/manuscript-reconciliation.json](docs/manuscript-reconciliation.json).
 
@@ -58,14 +59,15 @@ git clone https://github.com/rcorizzo/scoping-anomaly-detection.git
 cd scoping-anomaly-detection
 python3 -m venv .venv-revision
 .venv-revision/bin/python -m pip install -r scripts/requirements-revision.txt -r scripts/requirements-selected-figures.txt -r scripts/requirements-toolkit-heatmaps.txt
-.venv-revision/bin/python scripts/revision_analysis.py
+.venv-revision/bin/python scripts/revision_presentation.py
+.venv-revision/bin/python scripts/revision_presentation.py --verify-only
 .venv-revision/bin/python scripts/revision_analysis.py --verify-only
 .venv-revision/bin/python -m unittest discover -s scripts -p 'test_*.py' -v
 ```
 
-The offline analysis reads the frozen, contact-free record/tag table and generates the figures, tables, and manuscript summaries. See the [analysis documentation](revision_data/reviewer2/README.md) for input reconstruction and counting rules.
+The presentation workflow reads the same frozen, contact-free record/tag table without rewriting the numerical tables. The original analysis workflow remains available through `scripts/revision_analysis.py`. See the [analysis documentation](revision_data/reviewer2/README.md) for reconstruction and counting rules and the [presentation record](docs/presentation-revision.md) for the current layout.
 
-For the selected supplemental presentation files, install `scripts/requirements-selected-figures.txt` and run `python scripts/prepare_selected_cross_sections.py`. This retains the original sunbursts and creates derivatives without their redundant central labels; sector geometry, percentages, and legend values are preserved. The selected Sankey files are copied unchanged.
+To reproduce the uncropped intermediate files, run `python scripts/prepare_selected_cross_sections.py`. This preserves the source sunbursts and creates derivatives without their central labels; sectors, percentages, and legend values are retained. Selected Sankeys are copied unchanged at that stage. The current presentation script then applies the documented page crops.
 
 ## 4. Toolkit Source
 
