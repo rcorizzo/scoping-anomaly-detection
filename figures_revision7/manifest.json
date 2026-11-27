@@ -1,7 +1,7 @@
 {
   "records": 11079,
   "input_sha256": "25b09df7336b1bc8a9fc5df0a13452c5a8a5e4a997f042ad10d8e93fa19c7c61",
-  "script_sha256": "c17ac48533430616b3ecc3c5163141d18ab146a23208e8964d62177bff0c7526",
+  "script_sha256": "65b8996d21ff450d3e7108330dec3a039b3c1b0eeb96d40d8cf9ea36ef7bd1f1",
   "analysis_script_sha256": "bc0ac6d8c8eebc33105ba5d71b9eab6a7ce438bcc4b48e7dc942bdd3a24d084c",
   "pdf_serializer_script_sha256": "332188c757151d9f1c76a0ce41f8a6f3fe604faf7208d2831eb05485a3f33ab4",
   "software_versions": {
@@ -21,7 +21,7 @@
   "derived_tables": [
     {
       "path": "heatmap-row-composition.csv",
-      "sha256": "e98837eb9e948e92c4870d93dc91897bd14391d57646feaa94fe4352bfafb4c0"
+      "sha256": "6ea9c0d91ecefc01b3dee4364778e670268f2c36c511c123b35212b1153826c1"
     }
   ],
   "crops": [

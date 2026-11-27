@@ -175,8 +175,8 @@
     {
       "kind": "derived_heatmap_table",
       "path": "figures_revision7/heatmap-row-composition.csv",
-      "sha256": "e98837eb9e948e92c4870d93dc91897bd14391d57646feaa94fe4352bfafb4c0",
-      "manuscript_sha256": "e98837eb9e948e92c4870d93dc91897bd14391d57646feaa94fe4352bfafb4c0"
+      "sha256": "6ea9c0d91ecefc01b3dee4364778e670268f2c36c511c123b35212b1153826c1",
+      "manuscript_sha256": "6ea9c0d91ecefc01b3dee4364778e670268f2c36c511c123b35212b1153826c1"
     }
   ],
   "corrected_pairwise_heatmaps": {
@@ -187,13 +187,13 @@
     "verification_scope": "Numeric workbook cells; supplemental PDF geometry and labels are supplied artifacts.",
     "source_manuscript_commit": "f381c3ecba545b9248718c5871f924d9d3e0ab42"
   },
-  "manuscript_base_commit": "a224cfcebfe10e0f12f5c9fa0cd786d812a66602",
+  "manuscript_base_commit": "83ecddc4198f12ab519171aa14691e589175e1bf",
   "verification_date": "2026-11-27",
   "revision_identity": "File hashes identify the revised manuscript assets before its final commit.",
   "core_manuscript_figures": 11,
   "selected_manuscript_figures": 5,
   "presentation_manifest": "figures_revision7/manifest.json",
-  "presentation_manifest_sha256": "682e63ed4ab6c5a16f7aa7e5084ba36c737ed9c14dc3c0c9909b08e5a73c427f",
+  "presentation_manifest_sha256": "4e081a6c5e6b6a78f219b2fd5b3cb1cd71b0da0c400f707b46418667e8cf91a9",
   "presentation_verification": "docs/presentation-verification.json",
   "preserved_previous_plot_directories": [
     "figures_revision2",

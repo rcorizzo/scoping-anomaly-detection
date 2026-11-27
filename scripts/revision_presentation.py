@@ -219,7 +219,7 @@ def generate(root=ROOT, output=None):
     fields = ['dimension', 'domain', 'category', 'count', 'domain_records', 'category_records',
               'within_domain_prevalence_pct', 'row_assignment_total', 'row_assignment_share_pct']
     with table.open('w', newline='', encoding='utf-8') as stream:
-        writer = csv.DictWriter(stream, fieldnames=fields, extrasaction='ignore')
+        writer = csv.DictWriter(stream, fieldnames=fields, extrasaction='ignore', lineterminator='\n')
         writer.writeheader()
         writer.writerows(rows)
     crops = []
