@@ -1,10 +1,10 @@
 """Regenerate compact manuscript views without changing the frozen analysis."""
 
 import argparse
+import csv
 import importlib.metadata
 from io import BytesIO
 import json
-import math
 from pathlib import Path
 import textwrap
 
@@ -37,16 +37,26 @@ LABELS = {
 }
 MODEL_ORDER = ['Auto-encoder', 'CNN', 'RNN/LSTM', 'Attention-based', 'GAN',
                'Graph Neural Networks', 'Diffusion Models']
+HEATMAP_GROUPS = ('AI models - DL', 'Data type', 'Concerns')
 
 
 def display_label(value, width=17):
     return LABELS.get(value, '\n'.join(textwrap.wrap(value, width=width, break_long_words=False)))
 
 
-def heatmap_maximum(result):
-    plotted = {'AI models - DL', 'Data type', 'Concerns'}
-    rows = [row for row in result['cross'] if row['dimension'] in plotted] or result['cross']
-    return max(5, 5 * math.ceil(max(row['within_domain_prevalence_pct'] for row in rows) / 5))
+def heatmap_rows(group, result):
+    """Keep record counts and derive composition over the displayed row assignments."""
+    categories = result['categories'][group]
+    if group == 'AI models - DL':
+        categories = [category for category in MODEL_ORDER if category in categories]
+    rows = [row for row in result['cross']
+            if row['dimension'] == group and row['category'] in categories]
+    totals = {}
+    for row in rows:
+        totals[row['domain']] = totals.get(row['domain'], 0) + row['count']
+    return [{**row, 'row_assignment_total': totals[row['domain']],
+             'row_assignment_share_pct': 100 * row['count'] / totals[row['domain']]
+             if totals[row['domain']] else None} for row in rows]
 
 
 def annual_figure(group, title, result):
@@ -100,18 +110,19 @@ def annual_figure(group, title, result):
 def heatmap_figure(group, title, result):
     import numpy as np
     plt = plotting_setup()
-    cells = {(row['domain'], row['category']): row for row in result['cross'] if row['dimension'] == group}
+    cells = {(row['domain'], row['category']): row for row in heatmap_rows(group, result)}
     categories = result['categories'][group]
     if group == 'AI models - DL':
         categories = [category for category in MODEL_ORDER if category in categories]
     domains = sorted(result['categories']['Application Domain'],
                      key=lambda domain: (-cells[domain, categories[0]]['domain_records'], domain))
-    values = np.array([[cells[domain, category]['within_domain_prevalence_pct']
-                        for category in categories] for domain in domains])
-    vmax = heatmap_maximum(result)
+    values = np.array([[cells[domain, category]['row_assignment_share_pct']
+                        for category in categories] for domain in domains], dtype=float)
     fig, ax = plt.subplots(figsize=(9.0, 6.3))
     fig.subplots_adjust(left=.285, right=.985, bottom=.18, top=.82)
-    image = ax.imshow(values, cmap='Blues', vmin=0, vmax=vmax, aspect='auto')
+    cmap = plt.get_cmap('Blues').copy()
+    cmap.set_bad('#eeeeee')
+    image = ax.imshow(np.ma.masked_invalid(values), cmap=cmap, vmin=0, vmax=100, aspect='auto')
     ax.set_xticks(range(len(categories)), [display_label(value, 15) for value in categories], fontsize=12)
     ax.xaxis.tick_top()
     ax.tick_params(axis='x', pad=10, length=0)
@@ -132,10 +143,12 @@ def heatmap_figure(group, title, result):
             color = 'white' if luminance < .53 else '#183344'
             ax.text(j, i - .18, f"{cell['count']:,}", ha='center', va='center',
                     fontsize=15, fontweight='semibold', color=color)
-            ax.text(j, i + .22, f"{cell['within_domain_prevalence_pct']:.1f}%", ha='center',
+            share = cell['row_assignment_share_pct']
+            label = f'{share:.1f}%' if share is not None else 'N/A'
+            ax.text(j, i + .22, label, ha='center',
                     va='center', fontsize=12, color=color)
     bar = fig.add_axes([.285, .075, .70, .025])
-    fig.colorbar(image, cax=bar, orientation='horizontal', label='Within-domain prevalence (%)')
+    fig.colorbar(image, cax=bar, orientation='horizontal', label='Share of displayed tag assignments (%)')
     bar.tick_params(labelsize=11, length=3)
     bar.xaxis.label.set_size(12)
     return fig, ax
@@ -176,13 +189,12 @@ def crop_pdf(data, bounds):
 
 def generate(root=ROOT, output=None):
     root = Path(root).resolve()
-    output = Path(output).resolve() if output else root / 'figures_revision6'
-    if output in {root / 'figures_revision2', root / 'figures_revision5'}:
+    output = Path(output).resolve() if output else root / 'figures_revision7'
+    if output in {root / name for name in ('figures_revision2', 'figures_revision5', 'figures_revision6')}:
         raise ValueError('Refusing to overwrite earlier plot versions')
     if output.exists() and any(output.iterdir()):
         previous = output / 'manifest.json'
-        if not previous.exists() or json.loads(previous.read_text()).get('annual_panels') != [
-                'record_counts', 'assignment_composition']:
+        if not previous.exists() or json.loads(previous.read_text()).get('heatmap_normalization') != 'row_assignment_share':
             raise ValueError('Output directory contains a different artifact set')
     data = root / 'revision_data/reviewer2'
     records = load_records(data / 'record_tags.csv')
@@ -195,13 +207,21 @@ def generate(root=ROOT, output=None):
         fig.savefig(path, metadata={'CreationDate': None, 'ModDate': None})
         fig.savefig(path.with_suffix('.png'), dpi=160)
         plt.close(fig)
-    for group in ('AI models - DL', 'Data type', 'Concerns'):
+    for group in HEATMAP_GROUPS:
         slug, title = GROUPS[group]
         fig, _ = heatmap_figure(group, title, result)
         path = output / f'cross-domain-{slug}.pdf'
         fig.savefig(path, metadata={'CreationDate': None, 'ModDate': None})
         fig.savefig(path.with_suffix('.png'), dpi=160)
         plt.close(fig)
+    table = output / 'heatmap-row-composition.csv'
+    rows = [row for group in HEATMAP_GROUPS for row in heatmap_rows(group, result)]
+    fields = ['dimension', 'domain', 'category', 'count', 'domain_records', 'category_records',
+              'within_domain_prevalence_pct', 'row_assignment_total', 'row_assignment_share_pct']
+    with table.open('w', newline='', encoding='utf-8') as stream:
+        writer = csv.DictWriter(stream, fieldnames=fields, extrasaction='ignore')
+        writer.writeheader()
+        writer.writerows(rows)
     crops = []
     source_manifest = json.loads((root / 'figures_revision5/manifest.json').read_text())
     reviewed = {item['output']: item['output_sha256'] for item in source_manifest['files']}
@@ -222,11 +242,14 @@ def generate(root=ROOT, output=None):
         'software_versions': {name: importlib.metadata.version(name)
                               for name in ('matplotlib', 'numpy', 'openpyxl', 'pypdf')},
         'presentation': 'Annual counts and assignment composition; prior prevalence panel omitted. '
-                        'Prevalence data remain in annual.csv. Domain-normalized heatmaps use a common display scale '
-                        'and domain-only row labels; domain totals remain in cross.csv. '
+                        'Prevalence data remain in annual.csv and cross.csv. Heatmap percentages divide each count '
+                        'by the sum of displayed counts in its row, with a common 0--100% scale and domain-only labels. '
                         'Selected PDF footers/margins are cropped, without changing vector content.',
         'annual_panels': ['record_counts', 'assignment_composition'],
-        'heatmap_color_max_pct': heatmap_maximum(result),
+        'heatmap_color_max_pct': 100,
+        'heatmap_normalization': 'row_assignment_share',
+        'heatmap_zero_row': 'N/A; percentages are undefined when the assignment total is zero',
+        'derived_tables': [{'path': table.name, 'sha256': sha256(table)}],
         'crops': crops,
         'files': [{'path': path.name, 'sha256': sha256(path)} for path in sorted(output.glob('*.pdf'))],
         'numerical_tables': [{'path': path.name, 'sha256': sha256(path)} for path in sorted(data.iterdir())
@@ -240,7 +263,7 @@ def generate(root=ROOT, output=None):
 
 def verify(root=ROOT, output=None):
     root = Path(root).resolve()
-    output = Path(output).resolve() if output else root / 'figures_revision6'
+    output = Path(output).resolve() if output else root / 'figures_revision7'
     manifest = json.loads((output / 'manifest.json').read_text())
     data = root / 'revision_data/reviewer2'
     expected = {
@@ -251,7 +274,7 @@ def verify(root=ROOT, output=None):
     for key, path in expected.items():
         if manifest[key] != sha256(path):
             raise ValueError(f'Changed presentation dependency: {path.name}')
-    for directory, key in [(output, 'files'), (data, 'numerical_tables')]:
+    for directory, key in [(output, 'files'), (output, 'derived_tables'), (data, 'numerical_tables')]:
         for item in manifest[key]:
             if Path(item['path']).name != item['path'] or sha256(directory / item['path']) != item['sha256']:
                 raise ValueError(f'Changed presentation artifact: {item["path"]}')

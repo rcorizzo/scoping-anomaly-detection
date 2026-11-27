@@ -37,7 +37,8 @@ The results directory includes record-level exports, search configurations, proc
 
 The manuscript analysis is available in:
 
-- **[figures_revision6/](figures_revision6/)**: the current 16 manuscript views: eight compact annual plots, three restyled domain heatmaps, three cropped sunbursts, and two cropped Sankeys.
+- **[figures_revision7/](figures_revision7/)**: the current 16 manuscript views: eight compact annual plots, three row-normalized heatmaps, three cropped sunbursts, and two cropped Sankeys; `heatmap-row-composition.csv` supplies the displayed row totals and shares.
+- **[figures_revision6/](figures_revision6/)**: the preserved compact views with publication-prevalence heatmaps.
 - **[figures_revision2/](figures_revision2/)**: the preserved three-panel annual plots and original domain-normalized heatmaps.
 - **[revision_data/reviewer2/](revision_data/reviewer2/)**: the retained-record tag table, numerical CSV tables, generated LaTeX summaries, and analysis manifests.
 - **[heatmaps_corrected/](heatmaps_corrected/)**: 45 additional pairwise co-occurrence heatmaps and their count workbook.
@@ -46,7 +47,7 @@ The manuscript analysis is available in:
 
 The [evidence guide](docs/evidence-guide.md) provides a single index to result versions, configuration files, logs, source code, and supplemental visualizations.
 
-Current annual figures show record counts and assignment composition. The separate publication-prevalence panel is omitted, but all prevalence values remain in `annual.csv`. Assignment shares are not percentages of distinct records. The three domain heatmaps retain counts and within-domain publication percentages, with a common 0--25% color display range. The sunburst/Sankey crops remove embedded gray footnotes and surplus margins without changing vector content; the manuscript captions retain the counting definitions.
+Current annual figures show record counts and assignment composition. The separate publication-prevalence panel is omitted, but all prevalence values remain in `annual.csv`. Each heatmap percentage is its unchanged count divided by the sum of displayed counts in that row, multiplied by 100. Nonempty rows sum to 100% before rounding; the common color scale is 0--100%. These are shares of tag assignments, not percentages of distinct records. Publication-based heatmap prevalences remain in `cross.csv`. The sunburst/Sankey crops remove embedded gray footnotes and surplus margins without changing vector content; the manuscript captions retain the counting definitions.
 
 **Manuscript reconciliation covers the retained total, publication window, and named analytical assets.** The manuscript and response letter use 11,079 retained records and 2016--2025. The 11 core plot PDFs, five selected cross-sectional PDFs, frozen analysis input, generated analysis tables, and record-flow source match the manuscript checkout by SHA-256. The verification inventory identifies the checked files in [docs/manuscript-reconciliation.json](docs/manuscript-reconciliation.json).
 

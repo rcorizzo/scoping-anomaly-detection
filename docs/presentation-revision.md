@@ -2,14 +2,14 @@
 
 ## 1. Current Views
 
-The presentation revision, updated on 27 November 2026, uses the unchanged 11,079-record tag table and numerical CSVs. It writes 16 vector PDFs and annual/heatmap PNG previews to [figures_revision6](../figures_revision6/).
+The presentation revision, updated on 27 November 2026, uses the unchanged 11,079-record tag table and original numerical CSVs. It writes 16 vector PDFs, annual/heatmap PNG previews and a derived row-composition table to [figures_revision7](../figures_revision7/).
 
 1. Eight annual plots show counts and tag-assignment composition. The former publication-prevalence panel is omitted; its calculations remain in `revision_data/reviewer2/annual.csv`. Assignment shares sum to 100% over tags, not distinct records.
-2. Three heatmaps show the same domain/category counts and percentages as `cross.csv`. Rows display domain names only; domain totals remain available in that table and percentage denominators are unchanged. Column labels are wrapped, counts and percentages have different visual weight, and a common 0--25% display range improves contrast. This is a display range, not a change to percentage denominators or a claim that prevalence cannot exceed 25% generally.
+2. Three heatmaps retain the domain/category counts in `cross.csv` and normalize percentages by the sum of displayed counts in each row. Every nonempty row sums to 100% before rounding; zero-assignment rows are N/A. The derived `heatmap-row-composition.csv` records counts, domain totals, original publication prevalences, row-assignment totals and row shares. Rows show domain names only, and the color scale is 0--100%. For example, healthcare autoencoders account for 232/878 = 26.4% of displayed deep-model assignments; the original 232/4,969 publication prevalence remains in `cross.csv`.
 3. Three selected sunbursts are cropped 35 PDF points above the original lower edge, removing gray footnotes below their legends. Their existing center-label removal is retained.
 4. Two selected Sankeys are cropped 24 points above the original lower edge and at 875 points on the right. All node labels remain visible. Only page boxes change; vector operations, node/band geometry, and values are unchanged.
 
-Footnote definitions remain in manuscript captions and methods. Original assets in `taxonomy`, `sankey_property_groups`, `figures_revision2`, and `figures_revision5` are preserved. Cropped content remains in the underlying PDF stream outside its visible page bounds; it is not silently removed from the source archive.
+Footnote definitions remain in manuscript captions and methods. Original assets in `taxonomy`, `sankey_property_groups`, `figures_revision2`, `figures_revision5` and `figures_revision6` are preserved. The last of these retains the earlier publication-prevalence heatmaps. Cropped content remains in the underlying PDF stream outside its visible page bounds; it is not silently removed from the source archive.
 
 ## 2. Reproduction
 

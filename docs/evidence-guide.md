@@ -45,7 +45,8 @@ Two targeted heatmap files are imported verbatim from the newer supplied archive
 | Directory | Contents |
 | --- | --- |
 | [figures_revision2](../figures_revision2/) | Seven annual category figures, source attribution, and three domain-normalized heatmaps. |
-| [figures_revision6](../figures_revision6/) | Current compact annual figures, restyled domain heatmaps, and cropped selected sunburst/Sankey views. |
+| [figures_revision7](../figures_revision7/) | Current compact annual figures, row-normalized heatmaps and their derived CSV, and cropped selected sunburst/Sankey views. |
+| [figures_revision6](../figures_revision6/) | Preserved compact annual figures, publication-prevalence heatmaps, and cropped selected sunburst/Sankey views. |
 | [figures_revision4](../figures_revision4/) | Automated record-flow diagram source. |
 | [figures_revision5](../figures_revision5/) | Five selected manuscript Sankey/sunburst presentation files and provenance manifest. |
 | [heatmaps_corrected](../heatmaps_corrected/) | 45 supplied pairwise count heatmaps and workbook. |
@@ -58,9 +59,9 @@ Two targeted heatmap files are imported verbatim from the newer supplied archive
 | [top_paths](../top_paths/) | Four supplied path PDFs. |
 | [upset](../upset/) | Nine supplied intersection PDFs. |
 
-The supplemental manifests identify the author-supplied manuscript source commit. The 45 count heatmaps have a deposited direct-record generator and verified workflow; they remain distinct from the three domain-normalized manuscript heatmaps. The current [presentation workflow](presentation-revision.md) changes layout, not numerical data: annual plots omit the separate prevalence panel, heatmaps retain their values with clearer labels and contrast, and selected vector PDFs have tighter page bounds. Center-label-free sunbursts and uncropped Sankeys remain in `figures_revision5`; all earlier versions are preserved.
+The supplemental manifests identify the author-supplied manuscript source commit. The 45 count heatmaps have a deposited direct-record generator and verified workflow; they remain distinct from the three row-normalized manuscript heatmaps. The current [presentation workflow](presentation-revision.md) preserves counts and annual plots and derives heatmap percentages as shares of the displayed row assignments. Selected vector PDFs retain tighter page bounds. Center-label-free sunbursts and uncropped Sankeys remain in `figures_revision5`; all earlier versions, including the publication-prevalence heatmaps in `figures_revision6`, are preserved.
 
-Annual prevalence uses all retained records in a year. Core heatmap prevalence uses all retained records with the stated domain tag. Sunbursts instead condition on tags in both displayed dimensions and divide a record's unit weight across its tags. Sankey band weights and raw node labels are distinguished in the manuscript captions. These measures should not be interchanged.
+Annual prevalence uses all retained records in a year. Current heatmap shares use the sum of displayed counts in the corresponding row; the derived table is `figures_revision7/heatmap-row-composition.csv`. Publication-based domain prevalences remain in `revision_data/reviewer2/cross.csv`. Sunbursts condition on tags in both displayed dimensions and divide a record's unit weight across its tags. Sankey band weights and raw node labels are distinguished in the manuscript captions. These measures should not be interchanged.
 
 ## 5. Verification and Reuse
 

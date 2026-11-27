@@ -42,7 +42,7 @@ class RevisionPresentationTests(unittest.TestCase):
         self.assertAlmostEqual(axes[1].patches[0].get_height(), 200 / 3)
         self.assertEqual(fig.axes, list(axes))
 
-    def test_heatmap_annotations_keep_counts_and_domain_denominators(self):
+    def test_heatmap_annotations_keep_counts_and_use_row_assignment_totals(self):
         fig, ax = presentation.heatmap_figure('Models', 'Models', self.result)
         counts = {(row['domain'], row['category']): row for row in self.result['cross']}
         self.assertEqual(len(ax.texts), 8)
@@ -50,19 +50,44 @@ class RevisionPresentationTests(unittest.TestCase):
             self.assertNotIn('nan', text.get_text().lower())
         strings = [text.get_text() for text in ax.texts]
         self.assertIn('2', strings)
-        self.assertIn('100.0%', strings)
+        self.assertIn('66.7%', strings)
+        self.assertIn('33.3%', strings)
         self.assertIn('50.0%', strings)
         self.assertEqual(ax.images[0].get_clim(), (0, 100))
         self.assertEqual(sum(row['count'] for row in counts.values()), 5)
 
     def test_heatmap_scale_excludes_source_attributions(self):
         result = dict(self.result)
-        result['cross'] = [{**row, 'dimension': 'AI models - DL',
-                            'within_domain_prevalence_pct': row['within_domain_prevalence_pct'] / 4}
+        result['cross'] = [{**row, 'within_domain_prevalence_pct': row['within_domain_prevalence_pct'] / 4}
                            for row in self.result['cross']]
         result['cross'].append({'dimension': 'Sources', 'within_domain_prevalence_pct': 100})
-        self.assertTrue(hasattr(presentation, 'heatmap_maximum'))
-        self.assertEqual(presentation.heatmap_maximum(result), 25)
+        _, ax = presentation.heatmap_figure('Models', 'Models', result)
+        self.assertEqual(ax.images[0].get_clim(), (0, 100))
+
+    def test_heatmap_row_shares_sum_to_100_without_changing_counts(self):
+        rows = presentation.heatmap_rows('Models', self.result)
+        for domain in ['D', 'E']:
+            cells = [row for row in rows if row['domain'] == domain]
+            self.assertAlmostEqual(sum(row['row_assignment_share_pct'] for row in cells), 100)
+            self.assertEqual({row['row_assignment_total'] for row in cells},
+                             {sum(row['count'] for row in cells)})
+        cell = next(row for row in rows if row['domain'] == 'D' and row['category'] == 'A')
+        self.assertEqual(cell['count'], 2)
+        self.assertEqual(cell['domain_records'], 2)
+        self.assertEqual(cell['within_domain_prevalence_pct'], 100)
+        self.assertAlmostEqual(cell['row_assignment_share_pct'], 200 / 3)
+
+    def test_heatmap_empty_row_has_no_percentage_denominator(self):
+        records = [
+            {'id': 'one', 'year': 2016, 'tags': {'Application Domain': {'D'}, 'Models': {'A'}}},
+            {'id': 'empty', 'year': 2016, 'tags': {'Application Domain': {'Z'}, 'Models': set()}},
+        ]
+        result = summarize(records, ['Application Domain', 'Models'])
+        cell = next(row for row in presentation.heatmap_rows('Models', result) if row['domain'] == 'Z')
+        self.assertEqual(cell['row_assignment_total'], 0)
+        self.assertIsNone(cell['row_assignment_share_pct'])
+        _, ax = presentation.heatmap_figure('Models', 'Models', result)
+        self.assertIn('N/A', [text.get_text() for text in ax.texts])
 
     def test_heatmap_row_labels_contain_only_domain_names(self):
         _, ax = presentation.heatmap_figure('Models', 'Models', self.result)

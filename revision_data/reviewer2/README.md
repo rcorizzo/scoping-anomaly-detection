@@ -10,7 +10,7 @@ The source deposit is fixed at [commit `6673b47`](https://github.com/rcorizzo/sc
 
 ## 2. Regeneration
 
-The current manuscript views are in `figures_revision6/`. They show annual counts and assignment composition, restyle the three domain-normalized heatmaps, and crop selected sunburst/Sankey page bounds. Publication prevalences and all other numerical outputs remain unchanged. With the pinned analysis and PDF requirements installed, run:
+The current manuscript views are in `figures_revision7/`. Annual counts and assignment composition are unchanged. Heatmap percentages now divide each count by the sum of displayed counts in its row; `figures_revision7/heatmap-row-composition.csv` supplies the row totals and shares. The original publication prevalences and numerical outputs in this directory remain unchanged, and the previous views remain in `figures_revision6/`. With the pinned analysis and PDF requirements installed, run:
 
 ```bash
 .venv-revision/bin/python scripts/revision_presentation.py

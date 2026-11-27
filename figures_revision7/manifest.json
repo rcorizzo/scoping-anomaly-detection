@@ -1,0 +1,233 @@
+{
+  "records": 11079,
+  "input_sha256": "25b09df7336b1bc8a9fc5df0a13452c5a8a5e4a997f042ad10d8e93fa19c7c61",
+  "script_sha256": "c17ac48533430616b3ecc3c5163141d18ab146a23208e8964d62177bff0c7526",
+  "analysis_script_sha256": "bc0ac6d8c8eebc33105ba5d71b9eab6a7ce438bcc4b48e7dc942bdd3a24d084c",
+  "pdf_serializer_script_sha256": "332188c757151d9f1c76a0ce41f8a6f3fe604faf7208d2831eb05485a3f33ab4",
+  "software_versions": {
+    "matplotlib": "3.10.7",
+    "numpy": "2.3.5",
+    "openpyxl": "3.1.5",
+    "pypdf": "6.21.4"
+  },
+  "presentation": "Annual counts and assignment composition; prior prevalence panel omitted. Prevalence data remain in annual.csv and cross.csv. Heatmap percentages divide each count by the sum of displayed counts in its row, with a common 0--100% scale and domain-only labels. Selected PDF footers/margins are cropped, without changing vector content.",
+  "annual_panels": [
+    "record_counts",
+    "assignment_composition"
+  ],
+  "heatmap_color_max_pct": 100,
+  "heatmap_normalization": "row_assignment_share",
+  "heatmap_zero_row": "N/A; percentages are undefined when the assignment total is zero",
+  "derived_tables": [
+    {
+      "path": "heatmap-row-composition.csv",
+      "sha256": "e98837eb9e948e92c4870d93dc91897bd14391d57646feaa94fe4352bfafb4c0"
+    }
+  ],
+  "crops": [
+    {
+      "source": "figures_revision5/sunburst_application-domain_ai-models-dl_reported-only.pdf",
+      "output": "sunburst_application-domain_ai-models-dl_reported-only.pdf",
+      "source_sha256": "8461d5ade9fa2ec4acb22fc195e3013b4e96db598c2fd01a2b776b5f4936d445",
+      "output_sha256": "0b5f69b5b9044a8c765b8b1b44ab4e96cebd2064196ca1925ff4067232ca3c11",
+      "source_box": [
+        0.0,
+        0.0,
+        718.2748690844,
+        811.4702345422
+      ],
+      "crop_box": [
+        0,
+        35,
+        718.2748690844,
+        811.4702345422
+      ],
+      "content_operations_unchanged": true,
+      "operation": "crop_visible_page_only; original content retained"
+    },
+    {
+      "source": "figures_revision5/sunburst_application-domain_data-type_reported-only.pdf",
+      "output": "sunburst_application-domain_data-type_reported-only.pdf",
+      "source_sha256": "62ae2754cd326d7cdb63bfceddfbeb234393f8377d68f49f74a2d3dc72ee4dd0",
+      "output_sha256": "8c648657988bb4fa980ada7f9d23ce8820d8804dfca34b78d415d639dab78e6e",
+      "source_box": [
+        0.0,
+        0.0,
+        718.632,
+        811.6488
+      ],
+      "crop_box": [
+        0,
+        35,
+        718.632,
+        811.6488
+      ],
+      "content_operations_unchanged": true,
+      "operation": "crop_visible_page_only; original content retained"
+    },
+    {
+      "source": "figures_revision5/sunburst_application-domain_supervision-type_reported-only.pdf",
+      "output": "sunburst_application-domain_supervision-type_reported-only.pdf",
+      "source_sha256": "1d10ba118aabbc788b386663061c5354b1d1143dd64d7bd0bde37191c7987095",
+      "output_sha256": "676e0b337b4dd9be08d6498a25560ed3c2405bae3399c8d4b572c2df9902b7df",
+      "source_box": [
+        0.0,
+        0.0,
+        698.9076821526,
+        784.6178581297
+      ],
+      "crop_box": [
+        0,
+        35,
+        698.9076821526,
+        784.6178581297
+      ],
+      "content_operations_unchanged": true,
+      "operation": "crop_visible_page_only; original content retained"
+    },
+    {
+      "source": "figures_revision5/sankey_groups_application-domain_data-type_ai-models-dl_reported-only.pdf",
+      "output": "sankey_groups_application-domain_data-type_ai-models-dl_reported-only.pdf",
+      "source_sha256": "e07dfb3960dbf29b303f65808ca9b0f78b1a1400fc8f20112f3ae93f7fa846e6",
+      "output_sha256": "10d99cfb3af112e13dd19d367d819273d5476f9b5ce7ff16d86cb7249a7bd805",
+      "source_box": [
+        0.0,
+        0.0,
+        1035.409259897,
+        468.736625
+      ],
+      "crop_box": [
+        0,
+        24,
+        875,
+        468.736625
+      ],
+      "content_operations_unchanged": true,
+      "operation": "crop_visible_page_only; original content retained"
+    },
+    {
+      "source": "figures_revision5/sankey_groups_application-domain_data-type_ai-models-shallow_reported-only.pdf",
+      "output": "sankey_groups_application-domain_data-type_ai-models-shallow_reported-only.pdf",
+      "source_sha256": "b7204f84dbf828d96c920df2efe789abd6e9dc11992f316aa332d5b2f197cb14",
+      "output_sha256": "e333dc04a8cd867be45e5ca39e8703705ca07b283dfdf005e4c950538cdbd3db",
+      "source_box": [
+        0.0,
+        0.0,
+        1035.5619613188,
+        468.736625
+      ],
+      "crop_box": [
+        0,
+        24,
+        875,
+        468.736625
+      ],
+      "content_operations_unchanged": true,
+      "operation": "crop_visible_page_only; original content retained"
+    }
+  ],
+  "files": [
+    {
+      "path": "annual-application-domains.pdf",
+      "sha256": "3058a1fc9726b89e7539879bb07a8acdc87d621c4de25c65955a738c3bbeeafe"
+    },
+    {
+      "path": "annual-concerns.pdf",
+      "sha256": "9878beb53480826561cfea6334653a079481201e83b2b637ab297594a47bbbe3"
+    },
+    {
+      "path": "annual-data-types.pdf",
+      "sha256": "bbbc6ad6ee075e5b3e2ffbd2ddbc64652369153024bc3ed0151249b34b52fa9b"
+    },
+    {
+      "path": "annual-deep-models.pdf",
+      "sha256": "bbcf77b0b40bfd2fab2d5ab3fba165c93864c08dcf78ee7464843684e48f4a69"
+    },
+    {
+      "path": "annual-learning-settings.pdf",
+      "sha256": "9c89f88ffd114bf4c900ac55f8751b67cfce9ec15c575b99d22cf65eb7978aa9"
+    },
+    {
+      "path": "annual-shallow-models.pdf",
+      "sha256": "66ee51657289c07952bb92214e4e7fd7f781320d84f21f87cb723571fc824bec"
+    },
+    {
+      "path": "annual-sources.pdf",
+      "sha256": "eadf595d1ae533769700d23760b8ddc821714f8626f62dbcf577f70ce5df543c"
+    },
+    {
+      "path": "annual-supervision-types.pdf",
+      "sha256": "72edaac66f316601b83b2bfe4ef285e340e32c15acb4acd0432575c03f762ea2"
+    },
+    {
+      "path": "cross-domain-concerns.pdf",
+      "sha256": "3c256930fca441d6d3312dd6129fedd63e5c2be23f50ee3948dbf97f6917c015"
+    },
+    {
+      "path": "cross-domain-data-types.pdf",
+      "sha256": "17c2bb8db461914bbaa62cf295ab80bf887e760c3d179cfe02945b3a46fb3f83"
+    },
+    {
+      "path": "cross-domain-deep-models.pdf",
+      "sha256": "4cbe5ffa87e51662d2b8210f84624781fba1a2043cdb1e33d3e0d139ac4c2dea"
+    },
+    {
+      "path": "sankey_groups_application-domain_data-type_ai-models-dl_reported-only.pdf",
+      "sha256": "10d99cfb3af112e13dd19d367d819273d5476f9b5ce7ff16d86cb7249a7bd805"
+    },
+    {
+      "path": "sankey_groups_application-domain_data-type_ai-models-shallow_reported-only.pdf",
+      "sha256": "e333dc04a8cd867be45e5ca39e8703705ca07b283dfdf005e4c950538cdbd3db"
+    },
+    {
+      "path": "sunburst_application-domain_ai-models-dl_reported-only.pdf",
+      "sha256": "0b5f69b5b9044a8c765b8b1b44ab4e96cebd2064196ca1925ff4067232ca3c11"
+    },
+    {
+      "path": "sunburst_application-domain_data-type_reported-only.pdf",
+      "sha256": "8c648657988bb4fa980ada7f9d23ce8820d8804dfca34b78d415d639dab78e6e"
+    },
+    {
+      "path": "sunburst_application-domain_supervision-type_reported-only.pdf",
+      "sha256": "676e0b337b4dd9be08d6498a25560ed3c2405bae3399c8d4b572c2df9902b7df"
+    }
+  ],
+  "numerical_tables": [
+    {
+      "path": "annual-denominators.tex",
+      "sha256": "739efc45dabece82d485adcc423c1de9ce9701ab914b79f28c1cb566968ec569"
+    },
+    {
+      "path": "annual.csv",
+      "sha256": "19b12af2e5bd172ffb61cd130772a0b4aa54caf1ceb286718c9cd535e98c88e1"
+    },
+    {
+      "path": "coverage-table.tex",
+      "sha256": "4a1b0c29079fba04a8af3209eae3c530b9f446c2302fae8f1299a5155c9911e1"
+    },
+    {
+      "path": "coverage.csv",
+      "sha256": "18e97add3ad9d4f3af7340ad82600d9e2ed350b156d70577f6eb3300032132ab"
+    },
+    {
+      "path": "cross-concerns-summary.tex",
+      "sha256": "327834d7050469dde4e2583c6482e6df5f4616da14db233ea0272cddb9a5dea5"
+    },
+    {
+      "path": "cross-data-types-summary.tex",
+      "sha256": "1c5afb8649a22cab4e9d14a2de2bb9081c51fccbfe993848ccaede088581f608"
+    },
+    {
+      "path": "cross-deep-models-summary.tex",
+      "sha256": "60157ba8aa3720206b03931e92db6e4801aad06938ba809badd36f2ebe4ceee8"
+    },
+    {
+      "path": "cross.csv",
+      "sha256": "c1e1a091a9864974403ee7b1d7564dc2ab5614dec6a47dd7dfd50c63eed88522"
+    },
+    {
+      "path": "record_tags.csv",
+      "sha256": "25b09df7336b1bc8a9fc5df0a13452c5a8a5e4a997f042ad10d8e93fa19c7c61"
+    }
+  ]
+}

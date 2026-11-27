@@ -1,6 +1,6 @@
 {
   "status": "completed",
-  "scope": "Retained total and 2016--2025 publication window; 16 current presentation PDFs; frozen input, nine numerical tables and record-flow source",
+  "scope": "Retained total and 2016--2025 publication window; 16 current presentation PDFs with row-normalized heatmaps; derived row-share table; frozen input, nine original numerical tables and record-flow source",
   "retained_records": 11079,
   "publication_period": {
     "start": "2016-01-01",
@@ -12,69 +12,69 @@
   "files": [
     {
       "kind": "manuscript_figure",
-      "path": "figures_revision6/annual-application-domains.pdf",
+      "path": "figures_revision7/annual-application-domains.pdf",
       "sha256": "3058a1fc9726b89e7539879bb07a8acdc87d621c4de25c65955a738c3bbeeafe",
       "manuscript_sha256": "3058a1fc9726b89e7539879bb07a8acdc87d621c4de25c65955a738c3bbeeafe"
     },
     {
       "kind": "manuscript_figure",
-      "path": "figures_revision6/annual-concerns.pdf",
+      "path": "figures_revision7/annual-concerns.pdf",
       "sha256": "9878beb53480826561cfea6334653a079481201e83b2b637ab297594a47bbbe3",
       "manuscript_sha256": "9878beb53480826561cfea6334653a079481201e83b2b637ab297594a47bbbe3"
     },
     {
       "kind": "manuscript_figure",
-      "path": "figures_revision6/annual-data-types.pdf",
+      "path": "figures_revision7/annual-data-types.pdf",
       "sha256": "bbbc6ad6ee075e5b3e2ffbd2ddbc64652369153024bc3ed0151249b34b52fa9b",
       "manuscript_sha256": "bbbc6ad6ee075e5b3e2ffbd2ddbc64652369153024bc3ed0151249b34b52fa9b"
     },
     {
       "kind": "manuscript_figure",
-      "path": "figures_revision6/annual-deep-models.pdf",
+      "path": "figures_revision7/annual-deep-models.pdf",
       "sha256": "bbcf77b0b40bfd2fab2d5ab3fba165c93864c08dcf78ee7464843684e48f4a69",
       "manuscript_sha256": "bbcf77b0b40bfd2fab2d5ab3fba165c93864c08dcf78ee7464843684e48f4a69"
     },
     {
       "kind": "manuscript_figure",
-      "path": "figures_revision6/annual-learning-settings.pdf",
+      "path": "figures_revision7/annual-learning-settings.pdf",
       "sha256": "9c89f88ffd114bf4c900ac55f8751b67cfce9ec15c575b99d22cf65eb7978aa9",
       "manuscript_sha256": "9c89f88ffd114bf4c900ac55f8751b67cfce9ec15c575b99d22cf65eb7978aa9"
     },
     {
       "kind": "manuscript_figure",
-      "path": "figures_revision6/annual-shallow-models.pdf",
+      "path": "figures_revision7/annual-shallow-models.pdf",
       "sha256": "66ee51657289c07952bb92214e4e7fd7f781320d84f21f87cb723571fc824bec",
       "manuscript_sha256": "66ee51657289c07952bb92214e4e7fd7f781320d84f21f87cb723571fc824bec"
     },
     {
       "kind": "manuscript_figure",
-      "path": "figures_revision6/annual-sources.pdf",
+      "path": "figures_revision7/annual-sources.pdf",
       "sha256": "eadf595d1ae533769700d23760b8ddc821714f8626f62dbcf577f70ce5df543c",
       "manuscript_sha256": "eadf595d1ae533769700d23760b8ddc821714f8626f62dbcf577f70ce5df543c"
     },
     {
       "kind": "manuscript_figure",
-      "path": "figures_revision6/annual-supervision-types.pdf",
+      "path": "figures_revision7/annual-supervision-types.pdf",
       "sha256": "72edaac66f316601b83b2bfe4ef285e340e32c15acb4acd0432575c03f762ea2",
       "manuscript_sha256": "72edaac66f316601b83b2bfe4ef285e340e32c15acb4acd0432575c03f762ea2"
     },
     {
       "kind": "manuscript_figure",
-      "path": "figures_revision6/cross-domain-concerns.pdf",
-      "sha256": "8df0cb987b601b67cbdf3a202e7dae6651f746e52f153d3a4043b32fcd8332d3",
-      "manuscript_sha256": "8df0cb987b601b67cbdf3a202e7dae6651f746e52f153d3a4043b32fcd8332d3"
+      "path": "figures_revision7/cross-domain-concerns.pdf",
+      "sha256": "3c256930fca441d6d3312dd6129fedd63e5c2be23f50ee3948dbf97f6917c015",
+      "manuscript_sha256": "3c256930fca441d6d3312dd6129fedd63e5c2be23f50ee3948dbf97f6917c015"
     },
     {
       "kind": "manuscript_figure",
-      "path": "figures_revision6/cross-domain-data-types.pdf",
-      "sha256": "b76c3dc6e138a19abc02187537627cd35ffb530cfb2f45cc5aa1735275264d48",
-      "manuscript_sha256": "b76c3dc6e138a19abc02187537627cd35ffb530cfb2f45cc5aa1735275264d48"
+      "path": "figures_revision7/cross-domain-data-types.pdf",
+      "sha256": "17c2bb8db461914bbaa62cf295ab80bf887e760c3d179cfe02945b3a46fb3f83",
+      "manuscript_sha256": "17c2bb8db461914bbaa62cf295ab80bf887e760c3d179cfe02945b3a46fb3f83"
     },
     {
       "kind": "manuscript_figure",
-      "path": "figures_revision6/cross-domain-deep-models.pdf",
-      "sha256": "099ffd027b03bba713fdded45a9d0972b41011d82f456b6c2b615a264f5aaab1",
-      "manuscript_sha256": "099ffd027b03bba713fdded45a9d0972b41011d82f456b6c2b615a264f5aaab1"
+      "path": "figures_revision7/cross-domain-deep-models.pdf",
+      "sha256": "4cbe5ffa87e51662d2b8210f84624781fba1a2043cdb1e33d3e0d139ac4c2dea",
+      "manuscript_sha256": "4cbe5ffa87e51662d2b8210f84624781fba1a2043cdb1e33d3e0d139ac4c2dea"
     },
     {
       "kind": "analysis_input",
@@ -144,33 +144,39 @@
     },
     {
       "kind": "selected_manuscript_figure",
-      "path": "figures_revision6/sankey_groups_application-domain_data-type_ai-models-dl_reported-only.pdf",
+      "path": "figures_revision7/sankey_groups_application-domain_data-type_ai-models-dl_reported-only.pdf",
       "sha256": "10d99cfb3af112e13dd19d367d819273d5476f9b5ce7ff16d86cb7249a7bd805",
       "manuscript_sha256": "10d99cfb3af112e13dd19d367d819273d5476f9b5ce7ff16d86cb7249a7bd805"
     },
     {
       "kind": "selected_manuscript_figure",
-      "path": "figures_revision6/sankey_groups_application-domain_data-type_ai-models-shallow_reported-only.pdf",
+      "path": "figures_revision7/sankey_groups_application-domain_data-type_ai-models-shallow_reported-only.pdf",
       "sha256": "e333dc04a8cd867be45e5ca39e8703705ca07b283dfdf005e4c950538cdbd3db",
       "manuscript_sha256": "e333dc04a8cd867be45e5ca39e8703705ca07b283dfdf005e4c950538cdbd3db"
     },
     {
       "kind": "selected_manuscript_figure",
-      "path": "figures_revision6/sunburst_application-domain_ai-models-dl_reported-only.pdf",
+      "path": "figures_revision7/sunburst_application-domain_ai-models-dl_reported-only.pdf",
       "sha256": "0b5f69b5b9044a8c765b8b1b44ab4e96cebd2064196ca1925ff4067232ca3c11",
       "manuscript_sha256": "0b5f69b5b9044a8c765b8b1b44ab4e96cebd2064196ca1925ff4067232ca3c11"
     },
     {
       "kind": "selected_manuscript_figure",
-      "path": "figures_revision6/sunburst_application-domain_data-type_reported-only.pdf",
+      "path": "figures_revision7/sunburst_application-domain_data-type_reported-only.pdf",
       "sha256": "8c648657988bb4fa980ada7f9d23ce8820d8804dfca34b78d415d639dab78e6e",
       "manuscript_sha256": "8c648657988bb4fa980ada7f9d23ce8820d8804dfca34b78d415d639dab78e6e"
     },
     {
       "kind": "selected_manuscript_figure",
-      "path": "figures_revision6/sunburst_application-domain_supervision-type_reported-only.pdf",
+      "path": "figures_revision7/sunburst_application-domain_supervision-type_reported-only.pdf",
       "sha256": "676e0b337b4dd9be08d6498a25560ed3c2405bae3399c8d4b572c2df9902b7df",
       "manuscript_sha256": "676e0b337b4dd9be08d6498a25560ed3c2405bae3399c8d4b572c2df9902b7df"
+    },
+    {
+      "kind": "derived_heatmap_table",
+      "path": "figures_revision7/heatmap-row-composition.csv",
+      "sha256": "e98837eb9e948e92c4870d93dc91897bd14391d57646feaa94fe4352bfafb4c0",
+      "manuscript_sha256": "e98837eb9e948e92c4870d93dc91897bd14391d57646feaa94fe4352bfafb4c0"
     }
   ],
   "corrected_pairwise_heatmaps": {
@@ -181,16 +187,19 @@
     "verification_scope": "Numeric workbook cells; supplemental PDF geometry and labels are supplied artifacts.",
     "source_manuscript_commit": "f381c3ecba545b9248718c5871f924d9d3e0ab42"
   },
-  "manuscript_base_commit": "2ca027bd65256a6514f825ae4da36bac51f85053",
+  "manuscript_base_commit": "a224cfcebfe10e0f12f5c9fa0cd786d812a66602",
   "verification_date": "2026-11-27",
   "revision_identity": "File hashes identify the revised manuscript assets before its final commit.",
   "core_manuscript_figures": 11,
   "selected_manuscript_figures": 5,
-  "presentation_manifest": "figures_revision6/manifest.json",
-  "presentation_manifest_sha256": "447ecb99915a25a5131071db443265724b20995853634106a5bfdd212619debe",
+  "presentation_manifest": "figures_revision7/manifest.json",
+  "presentation_manifest_sha256": "682e63ed4ab6c5a16f7aa7e5084ba36c737ed9c14dc3c0c9909b08e5a73c427f",
   "presentation_verification": "docs/presentation-verification.json",
   "preserved_previous_plot_directories": [
     "figures_revision2",
-    "figures_revision5"
-  ]
+    "figures_revision5",
+    "figures_revision6"
+  ],
+  "matched_derived_heatmap_tables": 1,
+  "heatmap_percentage_unit": "displayed row tag assignments, not domain publications"
 }
