@@ -2,10 +2,10 @@
 
 ## 1. Current Views
 
-The 26 November 2026 presentation revision uses the unchanged 11,079-record tag table and numerical CSVs. It writes 16 vector PDFs and annual/heatmap PNG previews to [figures_revision6](../figures_revision6/).
+The presentation revision, updated on 27 November 2026, uses the unchanged 11,079-record tag table and numerical CSVs. It writes 16 vector PDFs and annual/heatmap PNG previews to [figures_revision6](../figures_revision6/).
 
 1. Eight annual plots show counts and tag-assignment composition. The former publication-prevalence panel is omitted; its calculations remain in `revision_data/reviewer2/annual.csv`. Assignment shares sum to 100% over tags, not distinct records.
-2. Three heatmaps show the same domain/category counts and percentages as `cross.csv`. Domain denominators remain unchanged. Labels are wrapped, counts and percentages have different visual weight, and a common 0--25% display range improves contrast. This is a display range, not a change to percentage denominators or a claim that prevalence cannot exceed 25% generally.
+2. Three heatmaps show the same domain/category counts and percentages as `cross.csv`. Rows display domain names only; domain totals remain available in that table and percentage denominators are unchanged. Column labels are wrapped, counts and percentages have different visual weight, and a common 0--25% display range improves contrast. This is a display range, not a change to percentage denominators or a claim that prevalence cannot exceed 25% generally.
 3. Three selected sunbursts are cropped 35 PDF points above the original lower edge, removing gray footnotes below their legends. Their existing center-label removal is retained.
 4. Two selected Sankeys are cropped 24 points above the original lower edge and at 875 points on the right. All node labels remain visible. Only page boxes change; vector operations, node/band geometry, and values are unchanged.
 

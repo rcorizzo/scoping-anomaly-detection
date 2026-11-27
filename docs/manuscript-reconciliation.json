@@ -61,20 +61,20 @@
     {
       "kind": "manuscript_figure",
       "path": "figures_revision6/cross-domain-concerns.pdf",
-      "sha256": "4250cb1db30c6667db6c25bde64e3b2a93ab2ee5ea3f0b66e6bfd1b29d291d43",
-      "manuscript_sha256": "4250cb1db30c6667db6c25bde64e3b2a93ab2ee5ea3f0b66e6bfd1b29d291d43"
+      "sha256": "8df0cb987b601b67cbdf3a202e7dae6651f746e52f153d3a4043b32fcd8332d3",
+      "manuscript_sha256": "8df0cb987b601b67cbdf3a202e7dae6651f746e52f153d3a4043b32fcd8332d3"
     },
     {
       "kind": "manuscript_figure",
       "path": "figures_revision6/cross-domain-data-types.pdf",
-      "sha256": "65d529b5c1556c2f148f74c34129bf19d145886a476bcb5df9250a7dc8b46ecf",
-      "manuscript_sha256": "65d529b5c1556c2f148f74c34129bf19d145886a476bcb5df9250a7dc8b46ecf"
+      "sha256": "b76c3dc6e138a19abc02187537627cd35ffb530cfb2f45cc5aa1735275264d48",
+      "manuscript_sha256": "b76c3dc6e138a19abc02187537627cd35ffb530cfb2f45cc5aa1735275264d48"
     },
     {
       "kind": "manuscript_figure",
       "path": "figures_revision6/cross-domain-deep-models.pdf",
-      "sha256": "74960e47240b12310c8e52d044ea3d8d065641d7dc0d4db0eb9b14cc0f2cc3ff",
-      "manuscript_sha256": "74960e47240b12310c8e52d044ea3d8d065641d7dc0d4db0eb9b14cc0f2cc3ff"
+      "sha256": "099ffd027b03bba713fdded45a9d0972b41011d82f456b6c2b615a264f5aaab1",
+      "manuscript_sha256": "099ffd027b03bba713fdded45a9d0972b41011d82f456b6c2b615a264f5aaab1"
     },
     {
       "kind": "analysis_input",
@@ -181,13 +181,13 @@
     "verification_scope": "Numeric workbook cells; supplemental PDF geometry and labels are supplied artifacts.",
     "source_manuscript_commit": "f381c3ecba545b9248718c5871f924d9d3e0ab42"
   },
-  "manuscript_base_commit": "49f5beeb2468463dc1a40fe3d48877d0da17eac6",
-  "verification_date": "2026-11-26",
+  "manuscript_base_commit": "2ca027bd65256a6514f825ae4da36bac51f85053",
+  "verification_date": "2026-11-27",
   "revision_identity": "File hashes identify the revised manuscript assets before its final commit.",
   "core_manuscript_figures": 11,
   "selected_manuscript_figures": 5,
   "presentation_manifest": "figures_revision6/manifest.json",
-  "presentation_manifest_sha256": "dfcf5e01ea7cff49c36b49dbaa28c536bac3dfcbfdd12e7a7eacdd3b086c6d88",
+  "presentation_manifest_sha256": "447ecb99915a25a5131071db443265724b20995853634106a5bfdd212619debe",
   "presentation_verification": "docs/presentation-verification.json",
   "preserved_previous_plot_directories": [
     "figures_revision2",

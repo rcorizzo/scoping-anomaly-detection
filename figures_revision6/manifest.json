@@ -1,7 +1,7 @@
 {
   "records": 11079,
   "input_sha256": "25b09df7336b1bc8a9fc5df0a13452c5a8a5e4a997f042ad10d8e93fa19c7c61",
-  "script_sha256": "65caa1325e254eb89c03d9c9297e3de363825cccc5b1dec40341388f48a495e5",
+  "script_sha256": "66dd1e8501098ff1f4e1acea2b98e4342ff7df4e8d1351936306c0202d9f69a7",
   "analysis_script_sha256": "bc0ac6d8c8eebc33105ba5d71b9eab6a7ce438bcc4b48e7dc942bdd3a24d084c",
   "pdf_serializer_script_sha256": "332188c757151d9f1c76a0ce41f8a6f3fe604faf7208d2831eb05485a3f33ab4",
   "software_versions": {
@@ -10,7 +10,7 @@
     "openpyxl": "3.1.5",
     "pypdf": "6.21.4"
   },
-  "presentation": "Annual counts and assignment composition; prior prevalence panel omitted. Prevalence data remain in annual.csv. Domain-normalized heatmaps use a common display scale. Selected PDF footers/margins are cropped, without changing vector content.",
+  "presentation": "Annual counts and assignment composition; prior prevalence panel omitted. Prevalence data remain in annual.csv. Domain-normalized heatmaps use a common display scale and domain-only row labels; domain totals remain in cross.csv. Selected PDF footers/margins are cropped, without changing vector content.",
   "annual_panels": [
     "record_counts",
     "assignment_composition"
@@ -153,15 +153,15 @@
     },
     {
       "path": "cross-domain-concerns.pdf",
-      "sha256": "4250cb1db30c6667db6c25bde64e3b2a93ab2ee5ea3f0b66e6bfd1b29d291d43"
+      "sha256": "8df0cb987b601b67cbdf3a202e7dae6651f746e52f153d3a4043b32fcd8332d3"
     },
     {
       "path": "cross-domain-data-types.pdf",
-      "sha256": "65d529b5c1556c2f148f74c34129bf19d145886a476bcb5df9250a7dc8b46ecf"
+      "sha256": "b76c3dc6e138a19abc02187537627cd35ffb530cfb2f45cc5aa1735275264d48"
     },
     {
       "path": "cross-domain-deep-models.pdf",
-      "sha256": "74960e47240b12310c8e52d044ea3d8d065641d7dc0d4db0eb9b14cc0f2cc3ff"
+      "sha256": "099ffd027b03bba713fdded45a9d0972b41011d82f456b6c2b615a264f5aaab1"
     },
     {
       "path": "sankey_groups_application-domain_data-type_ai-models-dl_reported-only.pdf",

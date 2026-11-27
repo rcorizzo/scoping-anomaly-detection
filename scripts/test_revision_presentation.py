@@ -64,6 +64,10 @@ class RevisionPresentationTests(unittest.TestCase):
         self.assertTrue(hasattr(presentation, 'heatmap_maximum'))
         self.assertEqual(presentation.heatmap_maximum(result), 25)
 
+    def test_heatmap_row_labels_contain_only_domain_names(self):
+        _, ax = presentation.heatmap_figure('Models', 'Models', self.result)
+        self.assertEqual([label.get_text() for label in ax.get_yticklabels()], ['D', 'E'])
+
     def test_long_domain_labels_fit_inside_canvas(self):
         records = [{'id': 'long', 'year': 2016,
                     'tags': {'Application Domain': {'Cyber-physical systems'}, 'Models': {'A'}}}]

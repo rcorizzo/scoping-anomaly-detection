@@ -115,9 +115,7 @@ def heatmap_figure(group, title, result):
     ax.set_xticks(range(len(categories)), [display_label(value, 15) for value in categories], fontsize=12)
     ax.xaxis.tick_top()
     ax.tick_params(axis='x', pad=10, length=0)
-    ax.set_yticks(range(len(domains)),
-                  [f"{domain}\n(n={cells[domain, categories[0]]['domain_records']:,})" for domain in domains],
-                  fontsize=13.5)
+    ax.set_yticks(range(len(domains)), domains, fontsize=13.5)
     ax.tick_params(axis='y', pad=9, length=0)
     ax.set_xticks(np.arange(-.5, len(categories), 1), minor=True)
     ax.set_yticks(np.arange(-.5, len(domains), 1), minor=True)
@@ -224,7 +222,8 @@ def generate(root=ROOT, output=None):
         'software_versions': {name: importlib.metadata.version(name)
                               for name in ('matplotlib', 'numpy', 'openpyxl', 'pypdf')},
         'presentation': 'Annual counts and assignment composition; prior prevalence panel omitted. '
-                        'Prevalence data remain in annual.csv. Domain-normalized heatmaps use a common display scale. '
+                        'Prevalence data remain in annual.csv. Domain-normalized heatmaps use a common display scale '
+                        'and domain-only row labels; domain totals remain in cross.csv. '
                         'Selected PDF footers/margins are cropped, without changing vector content.',
         'annual_panels': ['record_counts', 'assignment_composition'],
         'heatmap_color_max_pct': heatmap_maximum(result),

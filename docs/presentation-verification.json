@@ -1,6 +1,7 @@
 {
-  "verification_date": "2026-11-26",
+  "verification_date": "2026-11-27",
   "retained_records": 11079,
+  "heatmap_row_labels": "domain_names_only; domain totals retained in cross.csv",
   "annual_count_and_share_values_checked": 1040,
   "annual_two_panel_pdfs": 8,
   "heatmap_count_percentage_cells_checked": 168,
@@ -16,6 +17,6 @@
   "reviewer_quotes_preserved": 51,
   "citation_commands_preserved": true,
   "declarations_preserved": true,
-  "presentation_manifest_sha256": "dfcf5e01ea7cff49c36b49dbaa28c536bac3dfcbfdd12e7a7eacdd3b086c6d88",
-  "regression_tests_passed": 38
+  "presentation_manifest_sha256": "447ecb99915a25a5131071db443265724b20995853634106a5bfdd212619debe",
+  "regression_tests_passed": 39
 }
